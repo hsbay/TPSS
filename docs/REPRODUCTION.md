@@ -60,8 +60,14 @@ and WEO-based geographic processing code, was conducted
 exclusively on Workstation B.
 
 Two Python environments were used during this period:
-the shared ERA5 virtual environment and, later, the
-native Workstation B Python environment.
+the shared ERA5 virtual environment and the native
+Workstation B Python environment. Both environments
+had PyPSA and PyArrow installed by December 7, 2026,
+as established from installed package metadata.
+
+The precise chronology and distribution of development
+and model execution between these two environments
+have not been reconstructed.
 
 ### Workstation B — shared ERA5/TPSS virtual environment
 
@@ -78,9 +84,9 @@ Representative differences from Workstation A include:
 - HiGHS 1.16.1
 - NetCDF4 1.7.5.1
 
-This environment supported much of the subsequent ERA5
-and TPSS development. Its dependency consistency check
-passed on December 20, 2026.
+This environment was used during ERA5 and TPSS
+development. Its dependency consistency check passed
+on December 20, 2026.
 
 ### Workstation B — native Python environment
 
@@ -89,9 +95,9 @@ Python: 3.11.9
 
 Environment record: requirements-lock-regression.txt
 
-The later development and final v15e scientific and
-migration regression tests used the native Workstation B Python
-environment.
+This environment was used during TPSS development
+and model execution, including the final v15e scientific
+verification and migration regression tests.
 
 Representative package versions:
 
@@ -120,6 +126,12 @@ Python version, local compilation, and development history.
 
 The curated requirements.txt reflects the runtime package
 versions used for the successful final migration regressions.
+The final migration regressions demonstrated byte-identical
+reproduction of candidate-year hourly dispatch outputs
+within the native Workstation B environment.
+
+Reproduction of the final v15e scientific results using
+the shared ERA5 virtual environment has not been tested.
 Fresh-environment installation and cross-platform numerical
 reproduction remain to be independently verified.
 
