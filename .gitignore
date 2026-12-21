@@ -1,0 +1,29 @@
+# Operating system artifacts
+.DS_Store
+._*
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Generated solver outputs
+/processed/
+/processed_*/
+*.nc
+*.nc4
+*.npy
+*.npz
+
+# Temporary files
+*.tmp
+*.part
+
+# Local credentials
+.env
+.env.*
+
+# Source acquisition cache
+/IN/_source_cache/

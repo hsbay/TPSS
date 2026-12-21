@@ -1,0 +1,8 @@
+weo_region,solar_capacity_2025_gw,wind_capacity_2025_gw,source,methodology_note,source_url
+North America,228.973,184.083,IRENA Renewable Capacity Statistics 2026,IRENA North America less Greenland; WEO North America = Canada + Mexico + USA.,https://www.irena.org/Publications/2026/Mar/Renewable-capacity-statistics-2026
+Central and South America,90.116,50.663,IRENA Renewable Capacity Statistics 2026,IRENA Central America + Caribbean plus South America.,https://www.irena.org/Publications/2026/Mar/Renewable-capacity-statistics-2026
+Europe,438.006,299.063,IRENA Renewable Capacity Statistics 2026,"IRENA Europe plus Türkiye plus Israel, matching TPSS/WEO geography.",https://www.irena.org/Publications/2026/Mar/Renewable-capacity-statistics-2026
+Africa,21.003,11.469,IRENA Renewable Capacity Statistics 2026,IRENA Africa.,https://www.irena.org/Publications/2026/Mar/Renewable-capacity-statistics-2026
+Middle East,30.363,1.592,IRENA Renewable Capacity Statistics 2026,"IRENA Middle East less Israel and Palestine, matching TPSS/WEO geography.",https://www.irena.org/Publications/2026/Mar/Renewable-capacity-statistics-2026
+Eurasia,11.096,6.529,IRENA Renewable Capacity Statistics 2026,"IRENA Eurasia less Türkiye plus Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan.",https://www.irena.org/Publications/2026/Mar/Renewable-capacity-statistics-2026
+Asia Pacific,1563.296,737.968,IRENA Renewable Capacity Statistics 2026,"IRENA Asia + Oceania less Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan.",https://www.irena.org/Publications/2026/Mar/Renewable-capacity-statistics-2026

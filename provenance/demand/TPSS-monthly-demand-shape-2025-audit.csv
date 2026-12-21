@@ -1,0 +1,14 @@
+region,proxy_annual_twh,shape_source,notes
+North America,5509.720000,Ember North America + Mexico,Boundary-corrected aggregate
+Central and South America,1484.990000,Ember Latin America and Caribbean - Mexico,Boundary-corrected aggregate
+Europe,3741.080000,Ember Europe - Russia,Boundary-corrected aggregate
+Africa,594.330000,Egypt + Kenya + Morocco + Nigeria + South Africa + Tunisia,Partial-coverage monthly-shape composite; WEO remains annual authority
+Middle East,456.540000,Iran + Oman,"Partial-coverage monthly-shape composite; Kuwait incomplete, Qatar unavailable; WEO remains annual authority"
+Eurasia,1357.640000,Russia + Armenia + Azerbaijan + Georgia + Kazakhstan + Kyrgyzstan + Tajikistan,Country composite; Uzbekistan unavailable in Ember monthly demand
+Asia Pacific,16382.930000,Ember Asia - Eurasia movers + Oceania,Boundary-corrected aggregate
+
+audit_metric,value
+reconstructed_proxy_total_twh,29527.230000
+ember_world_2025_twh,31082.170000
+difference_twh,-1554.940000
+important,Proxy annual totals are diagnostic only; normalize monthly shares and scale with WEO/TES annual regional demand.

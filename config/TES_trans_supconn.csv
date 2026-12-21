@@ -1,0 +1,10 @@
+Endpoint A,Endpoint B,2025_operational_gw,2038_central_mobilization_gw,2038_high_mobilization_gw,notes,Rationale
+NA,C&S America,0.3 GW,1–2 GW,3 GW,,Small base; a few modern HVDC/HVAC projects matter more than CAGR
+Europe,Africa,~0.6–0.7 GW,5–7 GW,8–10 GW,,ELMED + GREGY already establish a real multi-GW project pathway
+Europe,Middle East,~0.6–0.9 GW,2–4 GW,5–6 GW,mostly outward from Europe,Several physically reasonable eastern-Mediterranean/Türkiye pathways
+Europe,Eurasia,~3.2–3.9 GW,7–10 GW,12 GW,depending on Türkiye–Georgia availability,Existing terrestrial routes + Black Sea corridor; strong regional logic
+Africa,Middle East,~0.3 GW,3–5 GW,6 GW,,Egypt–Saudi scale alone shows multi-GW interface is realistic
+Middle East,Eurasia,~1.3 GW,3–5 GW,6–8 GW,,Shorter terrestrial interfaces and regional synchronization possibilities
+Middle East,Asia Pacific,0.38 GW,3–5 GW,6–8 GW,primarily ME→AP,India–Saudi interconnection is now under bilateral governmental discussion; India/UAE cooperation also exists. (Press Information Bureau)
+Eurasia,Asia Pacific,2.7 GW,5–8 GW,10 GW,nominal,CASA-1000 plus Central/South Asian expansion pathways
+NA,Europe,0 GW,0 GW,2 GW,"Technically conceivable, but no mature institutional project today; scenario-only 1-3GW",

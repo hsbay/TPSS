@@ -1,0 +1,1141 @@
+iso3,region,source,field,status,value
+EGY,Africa_north,Hydro,Generation (TWh),reported,14.84
+ZAF,Africa_south,Hydro,Generation (TWh),reported,1.82
+MAR,Africa_north,Hydro,Generation (TWh),reported,0.922
+NGA,Africa_south,Hydro,Generation (TWh),reported,13.395
+ETH,Africa_south,Hydro,Generation (TWh),reported,32.19
+TUN,Africa_north,Hydro,Generation (TWh),reported,0.008
+KEN,Africa_south,Hydro,Generation (TWh),reported,2.932
+CHN,EastAsia,Hydro,Generation (TWh),reported,1392.157
+IND,India,Hydro,Generation (TWh),reported,178.202
+JPN,EastAsia,Hydro,Generation (TWh),reported,74.253
+KOR,EastAsia,Hydro,Generation (TWh),reported,3.805
+IDN,SEAsia,Hydro,Generation (TWh),reported,35.569
+VNM,SEAsia,Hydro,Generation (TWh),reported,101.826
+TWN,EastAsia,Hydro,Generation (TWh),reported,5.499
+THA,SEAsia,Hydro,Generation (TWh),reported,7.833
+MYS,SEAsia,Hydro,Generation (TWh),reported,34.599
+PAK,India,Hydro,Generation (TWh),reported,39.418
+PHL,SEAsia,Hydro,Generation (TWh),reported,12.694
+KAZ,MiddleEast,Hydro,Generation (TWh),reported,10.439
+BGD,India,Hydro,Generation (TWh),reported,0.642
+UZB,MiddleEast,Hydro,Generation (TWh),reported,6.3
+SGP,SEAsia,Hydro,Generation (TWh),absent_record,
+AZE,MiddleEast,Hydro,Generation (TWh),reported,2.835
+KHM,SEAsia,Hydro,Generation (TWh),reported,5.31
+TJK,MiddleEast,Hydro,Generation (TWh),reported,22.674
+LKA,India,Hydro,Generation (TWh),reported,7.713
+KGZ,MiddleEast,Hydro,Generation (TWh),reported,12.01
+GEO,MiddleEast,Hydro,Generation (TWh),reported,10.642
+MNG,EastAsia,Hydro,Generation (TWh),reported,0.061
+ARM,MiddleEast,Hydro,Generation (TWh),reported,1.722
+RUS,Europe_east,Hydro,Generation (TWh),reported,199.952
+DEU,Europe_west,Hydro,Generation (TWh),reported,18.278
+FRA,Europe_west,Hydro,Generation (TWh),reported,59.418
+TUR,MiddleEast,Hydro,Generation (TWh),reported,57.27
+ITA,Europe_west,Hydro,Generation (TWh),reported,41.748
+GBR,Europe_west,Hydro,Generation (TWh),reported,5.416
+ESP,Europe_west,Hydro,Generation (TWh),reported,32.767
+POL,Europe_east,Hydro,Generation (TWh),reported,1.703
+NOR,Europe_west,Hydro,Generation (TWh),reported,144.777
+SWE,Europe_west,Hydro,Generation (TWh),reported,68.197
+NLD,Europe_west,Hydro,Generation (TWh),reported,0.09
+FIN,Europe_west,Hydro,Generation (TWh),reported,12.464
+BEL,Europe_west,Hydro,Generation (TWh),reported,0.254
+AUT,Europe_west,Hydro,Generation (TWh),reported,38.012
+CZE,Europe_east,Hydro,Generation (TWh),reported,1.723
+CHE,Europe_west,Hydro,Generation (TWh),reported,33.981
+PRT,Europe_west,Hydro,Generation (TWh),reported,15.205
+GRC,Europe_east,Hydro,Generation (TWh),reported,3.43
+ROU,Europe_east,Hydro,Generation (TWh),reported,12.088
+HUN,Europe_east,Hydro,Generation (TWh),reported,0.249
+BLR,Europe_east,Hydro,Generation (TWh),reported,0.336
+DNK,Europe_west,Hydro,Generation (TWh),reported,0.012
+SRB,Europe_east,Hydro,Generation (TWh),reported,8.028
+IRL,Europe_west,Hydro,Generation (TWh),reported,0.652
+BGR,Europe_east,Hydro,Generation (TWh),reported,2.545
+SVK,Europe_east,Hydro,Generation (TWh),reported,3.148
+HRV,Europe_east,Hydro,Generation (TWh),reported,5.785
+ISL,Europe_west,Hydro,Generation (TWh),reported,13.013
+SVN,Europe_east,Hydro,Generation (TWh),reported,4.077
+LTU,Europe_east,Hydro,Generation (TWh),reported,0.343
+BIH,Europe_east,Hydro,Generation (TWh),reported,5.288
+ALB,Europe_east,Hydro,Generation (TWh),reported,8.095
+EST,Europe_east,Hydro,Generation (TWh),reported,0.031
+LVA,Europe_east,Hydro,Generation (TWh),reported,2.961
+XKX,Europe_east,Hydro,Generation (TWh),reported,0.235
+MKD,Europe_east,Hydro,Generation (TWh),reported,1.273
+LUX,Europe_west,Hydro,Generation (TWh),reported,0.077
+MDA,Europe_east,Hydro,Generation (TWh),reported,0.344
+CYP,MiddleEast,Hydro,Generation (TWh),reported,0.0
+MNE,Europe_east,Hydro,Generation (TWh),reported,1.438
+MLT,Europe_west,Hydro,Generation (TWh),reported,0.0
+BRA,SA_south,Hydro,Generation (TWh),reported,397.896
+MEX,North_America,Hydro,Generation (TWh),reported,29.283
+ARG,SA_south,Hydro,Generation (TWh),reported,24.973
+COL,SA_north,Hydro,Generation (TWh),reported,62.495
+CHL,SA_south,Hydro,Generation (TWh),reported,19.68
+PER,SA_north,Hydro,Generation (TWh),reported,33.87
+ECU,SA_north,Hydro,Generation (TWh),reported,28.515
+PRY,SA_south,Hydro,Generation (TWh),reported,45.11
+DOM,SA_north,Hydro,Generation (TWh),reported,1.494
+PRI,SA_north,Hydro,Generation (TWh),reported,0.003
+URY,SA_south,Hydro,Generation (TWh),reported,3.282
+BOL,SA_south,Hydro,Generation (TWh),reported,3.802
+CRI,SA_north,Hydro,Generation (TWh),reported,9.689
+SLV,SA_north,Hydro,Generation (TWh),reported,2.106
+SAU,MiddleEast,Hydro,Generation (TWh),absent_record,
+IRN,MiddleEast,Hydro,Generation (TWh),reported,11.958
+ARE,MiddleEast,Hydro,Generation (TWh),absent_record,
+KWT,MiddleEast,Hydro,Generation (TWh),reported,0.0
+ISR,MiddleEast,Hydro,Generation (TWh),reported,0.0
+OMN,MiddleEast,Hydro,Generation (TWh),reported,0.0
+USA,North_America,Hydro,Generation (TWh),reported,241.7
+CAN,North_America,Hydro,Generation (TWh),reported,348.474
+AUS,Australia,Hydro,Generation (TWh),reported,12.611
+NZL,Australia,Hydro,Generation (TWh),reported,23.768
+EGY,Africa_north,Hydro,Capacity (GW),reported,2.83
+ZAF,Africa_south,Hydro,Capacity (GW),reported,0.75
+MAR,Africa_north,Hydro,Capacity (GW),reported,1.31
+NGA,Africa_south,Hydro,Capacity (GW),reported,2.9
+ETH,Africa_south,Hydro,Capacity (GW),reported,9.21
+TUN,Africa_north,Hydro,Capacity (GW),reported,0.07
+KEN,Africa_south,Hydro,Capacity (GW),reported,0.89
+CHN,EastAsia,Hydro,Capacity (GW),reported,382.08
+IND,India,Hydro,Capacity (GW),reported,49.12
+JPN,EastAsia,Hydro,Capacity (GW),reported,28.3
+KOR,EastAsia,Hydro,Capacity (GW),reported,1.83
+IDN,SEAsia,Hydro,Capacity (GW),missing_value,
+VNM,SEAsia,Hydro,Capacity (GW),missing_value,
+TWN,EastAsia,Hydro,Capacity (GW),reported,2.12
+THA,SEAsia,Hydro,Capacity (GW),reported,3.13
+MYS,SEAsia,Hydro,Capacity (GW),reported,6.27
+PAK,India,Hydro,Capacity (GW),reported,11.52
+PHL,SEAsia,Hydro,Capacity (GW),reported,3.15
+KAZ,MiddleEast,Hydro,Capacity (GW),reported,2.85
+BGD,India,Hydro,Capacity (GW),reported,0.23
+UZB,MiddleEast,Hydro,Capacity (GW),reported,2.44
+SGP,SEAsia,Hydro,Capacity (GW),absent_record,
+AZE,MiddleEast,Hydro,Capacity (GW),reported,1.44
+KHM,SEAsia,Hydro,Capacity (GW),reported,1.8
+TJK,MiddleEast,Hydro,Capacity (GW),reported,5.84
+LKA,India,Hydro,Capacity (GW),missing_value,
+KGZ,MiddleEast,Hydro,Capacity (GW),missing_value,
+GEO,MiddleEast,Hydro,Capacity (GW),reported,3.52
+MNG,EastAsia,Hydro,Capacity (GW),reported,0.03
+ARM,MiddleEast,Hydro,Capacity (GW),reported,1.34
+RUS,Europe_east,Hydro,Capacity (GW),reported,51.83
+DEU,Europe_west,Hydro,Capacity (GW),reported,5.69
+FRA,Europe_west,Hydro,Capacity (GW),reported,24.31
+TUR,MiddleEast,Hydro,Capacity (GW),reported,32.29
+ITA,Europe_west,Hydro,Capacity (GW),reported,19.35
+GBR,Europe_west,Hydro,Capacity (GW),reported,2.19
+ESP,Europe_west,Hydro,Capacity (GW),reported,16.79
+POL,Europe_east,Hydro,Capacity (GW),reported,0.99
+NOR,Europe_west,Hydro,Capacity (GW),reported,34.65
+SWE,Europe_west,Hydro,Capacity (GW),reported,16.31
+NLD,Europe_west,Hydro,Capacity (GW),missing_value,
+FIN,Europe_west,Hydro,Capacity (GW),reported,3.22
+BEL,Europe_west,Hydro,Capacity (GW),reported,0.11
+AUT,Europe_west,Hydro,Capacity (GW),reported,15.75
+CZE,Europe_east,Hydro,Capacity (GW),reported,1.12
+CHE,Europe_west,Hydro,Capacity (GW),reported,16.05
+PRT,Europe_west,Hydro,Capacity (GW),reported,8.37
+GRC,Europe_east,Hydro,Capacity (GW),reported,3.49
+ROU,Europe_east,Hydro,Capacity (GW),reported,6.62
+HUN,Europe_east,Hydro,Capacity (GW),reported,0.06
+BLR,Europe_east,Hydro,Capacity (GW),reported,0.09
+DNK,Europe_west,Hydro,Capacity (GW),reported,0.01
+SRB,Europe_east,Hydro,Capacity (GW),reported,2.51
+IRL,Europe_west,Hydro,Capacity (GW),reported,0.24
+BGR,Europe_east,Hydro,Capacity (GW),reported,2.55
+SVK,Europe_east,Hydro,Capacity (GW),reported,1.61
+HRV,Europe_east,Hydro,Capacity (GW),reported,2.19
+ISL,Europe_west,Hydro,Capacity (GW),missing_value,
+SVN,Europe_east,Hydro,Capacity (GW),reported,1.14
+LTU,Europe_east,Hydro,Capacity (GW),reported,0.12
+BIH,Europe_east,Hydro,Capacity (GW),reported,1.88
+ALB,Europe_east,Hydro,Capacity (GW),missing_value,
+EST,Europe_east,Hydro,Capacity (GW),reported,0.01
+LVA,Europe_east,Hydro,Capacity (GW),reported,1.59
+XKX,Europe_east,Hydro,Capacity (GW),missing_value,
+MKD,Europe_east,Hydro,Capacity (GW),reported,0.72
+LUX,Europe_west,Hydro,Capacity (GW),reported,0.03
+MDA,Europe_east,Hydro,Capacity (GW),reported,0.06
+CYP,MiddleEast,Hydro,Capacity (GW),reported,0.0
+MNE,Europe_east,Hydro,Capacity (GW),reported,0.7
+MLT,Europe_west,Hydro,Capacity (GW),reported,0.0
+BRA,SA_south,Hydro,Capacity (GW),reported,110.27
+MEX,North_America,Hydro,Capacity (GW),reported,12.84
+ARG,SA_south,Hydro,Capacity (GW),reported,9.19
+COL,SA_north,Hydro,Capacity (GW),reported,13.22
+CHL,SA_south,Hydro,Capacity (GW),reported,7.64
+PER,SA_north,Hydro,Capacity (GW),reported,5.77
+ECU,SA_north,Hydro,Capacity (GW),reported,5.39
+PRY,SA_south,Hydro,Capacity (GW),reported,8.82
+DOM,SA_north,Hydro,Capacity (GW),reported,0.63
+PRI,SA_north,Hydro,Capacity (GW),reported,0.1
+URY,SA_south,Hydro,Capacity (GW),reported,1.54
+BOL,SA_south,Hydro,Capacity (GW),reported,0.72
+CRI,SA_north,Hydro,Capacity (GW),reported,2.34
+SLV,SA_north,Hydro,Capacity (GW),missing_value,
+SAU,MiddleEast,Hydro,Capacity (GW),absent_record,
+IRN,MiddleEast,Hydro,Capacity (GW),missing_value,
+ARE,MiddleEast,Hydro,Capacity (GW),absent_record,
+KWT,MiddleEast,Hydro,Capacity (GW),reported,0.0
+ISR,MiddleEast,Hydro,Capacity (GW),reported,0.01
+OMN,MiddleEast,Hydro,Capacity (GW),reported,0.0
+USA,North_America,Hydro,Capacity (GW),reported,84.15
+CAN,North_America,Hydro,Capacity (GW),reported,84.13
+AUS,Australia,Hydro,Capacity (GW),reported,7.71
+NZL,Australia,Hydro,Capacity (GW),reported,5.5
+EGY,Africa_north,Nuclear,Generation (TWh),absent_record,
+ZAF,Africa_south,Nuclear,Generation (TWh),reported,10.21
+MAR,Africa_north,Nuclear,Generation (TWh),reported,0.0
+NGA,Africa_south,Nuclear,Generation (TWh),reported,0.0
+ETH,Africa_south,Nuclear,Generation (TWh),reported,0.0
+TUN,Africa_north,Nuclear,Generation (TWh),reported,0.0
+KEN,Africa_south,Nuclear,Generation (TWh),reported,0.0
+CHN,EastAsia,Nuclear,Generation (TWh),reported,485.23
+IND,India,Nuclear,Generation (TWh),reported,53.815
+JPN,EastAsia,Nuclear,Generation (TWh),reported,94.065
+KOR,EastAsia,Nuclear,Generation (TWh),reported,184.693
+IDN,SEAsia,Nuclear,Generation (TWh),absent_record,
+VNM,SEAsia,Nuclear,Generation (TWh),reported,0.0
+TWN,EastAsia,Nuclear,Generation (TWh),reported,3.237
+THA,SEAsia,Nuclear,Generation (TWh),absent_record,
+MYS,SEAsia,Nuclear,Generation (TWh),absent_record,
+PAK,India,Nuclear,Generation (TWh),reported,23.982
+PHL,SEAsia,Nuclear,Generation (TWh),reported,0.0
+KAZ,MiddleEast,Nuclear,Generation (TWh),absent_record,
+BGD,India,Nuclear,Generation (TWh),reported,0.0
+UZB,MiddleEast,Nuclear,Generation (TWh),reported,0.0
+SGP,SEAsia,Nuclear,Generation (TWh),absent_record,
+AZE,MiddleEast,Nuclear,Generation (TWh),reported,0.0
+KHM,SEAsia,Nuclear,Generation (TWh),absent_record,
+TJK,MiddleEast,Nuclear,Generation (TWh),reported,0.0
+LKA,India,Nuclear,Generation (TWh),absent_record,
+KGZ,MiddleEast,Nuclear,Generation (TWh),reported,0.0
+GEO,MiddleEast,Nuclear,Generation (TWh),reported,0.0
+MNG,EastAsia,Nuclear,Generation (TWh),reported,0.0
+ARM,MiddleEast,Nuclear,Generation (TWh),reported,2.661
+RUS,Europe_east,Nuclear,Generation (TWh),reported,218.624
+DEU,Europe_west,Nuclear,Generation (TWh),reported,0.0
+FRA,Europe_west,Nuclear,Generation (TWh),reported,392.048
+TUR,MiddleEast,Nuclear,Generation (TWh),reported,0.0
+ITA,Europe_west,Nuclear,Generation (TWh),reported,0.0
+GBR,Europe_west,Nuclear,Generation (TWh),reported,36.378
+ESP,Europe_west,Nuclear,Generation (TWh),reported,54.113
+POL,Europe_east,Nuclear,Generation (TWh),reported,0.0
+NOR,Europe_west,Nuclear,Generation (TWh),reported,0.0
+SWE,Europe_west,Nuclear,Generation (TWh),reported,46.654
+NLD,Europe_west,Nuclear,Generation (TWh),reported,3.985
+FIN,Europe_west,Nuclear,Generation (TWh),reported,32.804
+BEL,Europe_west,Nuclear,Generation (TWh),reported,24.147
+AUT,Europe_west,Nuclear,Generation (TWh),reported,0.0
+CZE,Europe_east,Nuclear,Generation (TWh),reported,31.948
+CHE,Europe_west,Nuclear,Generation (TWh),reported,19.426
+PRT,Europe_west,Nuclear,Generation (TWh),reported,0.0
+GRC,Europe_east,Nuclear,Generation (TWh),reported,0.0
+ROU,Europe_east,Nuclear,Generation (TWh),reported,10.205
+HUN,Europe_east,Nuclear,Generation (TWh),reported,16.089
+BLR,Europe_east,Nuclear,Generation (TWh),reported,16.977
+DNK,Europe_west,Nuclear,Generation (TWh),reported,0.0
+SRB,Europe_east,Nuclear,Generation (TWh),reported,0.0
+IRL,Europe_west,Nuclear,Generation (TWh),reported,0.0
+BGR,Europe_east,Nuclear,Generation (TWh),reported,14.858
+SVK,Europe_east,Nuclear,Generation (TWh),reported,19.322
+HRV,Europe_east,Nuclear,Generation (TWh),reported,0.0
+ISL,Europe_west,Nuclear,Generation (TWh),reported,0.0
+SVN,Europe_east,Nuclear,Generation (TWh),reported,5.836
+LTU,Europe_east,Nuclear,Generation (TWh),reported,0.0
+BIH,Europe_east,Nuclear,Generation (TWh),reported,0.0
+ALB,Europe_east,Nuclear,Generation (TWh),reported,0.0
+EST,Europe_east,Nuclear,Generation (TWh),reported,0.0
+LVA,Europe_east,Nuclear,Generation (TWh),reported,0.0
+XKX,Europe_east,Nuclear,Generation (TWh),reported,0.0
+MKD,Europe_east,Nuclear,Generation (TWh),reported,0.0
+LUX,Europe_west,Nuclear,Generation (TWh),reported,0.0
+MDA,Europe_east,Nuclear,Generation (TWh),reported,0.0
+CYP,MiddleEast,Nuclear,Generation (TWh),reported,0.0
+MNE,Europe_east,Nuclear,Generation (TWh),reported,0.0
+MLT,Europe_west,Nuclear,Generation (TWh),reported,0.0
+BRA,SA_south,Nuclear,Generation (TWh),reported,15.797
+MEX,North_America,Nuclear,Generation (TWh),reported,10.105
+ARG,SA_south,Nuclear,Generation (TWh),reported,10.761
+COL,SA_north,Nuclear,Generation (TWh),reported,0.0
+CHL,SA_south,Nuclear,Generation (TWh),reported,0.0
+PER,SA_north,Nuclear,Generation (TWh),reported,0.0
+ECU,SA_north,Nuclear,Generation (TWh),reported,0.0
+PRY,SA_south,Nuclear,Generation (TWh),reported,0.0
+DOM,SA_north,Nuclear,Generation (TWh),reported,0.0
+PRI,SA_north,Nuclear,Generation (TWh),reported,0.0
+URY,SA_south,Nuclear,Generation (TWh),reported,0.0
+BOL,SA_south,Nuclear,Generation (TWh),reported,0.0
+CRI,SA_north,Nuclear,Generation (TWh),reported,0.0
+SLV,SA_north,Nuclear,Generation (TWh),absent_record,
+SAU,MiddleEast,Nuclear,Generation (TWh),absent_record,
+IRN,MiddleEast,Nuclear,Generation (TWh),reported,5.388
+ARE,MiddleEast,Nuclear,Generation (TWh),reported,39.053
+KWT,MiddleEast,Nuclear,Generation (TWh),reported,0.0
+ISR,MiddleEast,Nuclear,Generation (TWh),reported,0.0
+OMN,MiddleEast,Nuclear,Generation (TWh),reported,0.0
+USA,North_America,Nuclear,Generation (TWh),reported,784.78
+CAN,North_America,Nuclear,Generation (TWh),reported,84.826
+AUS,Australia,Nuclear,Generation (TWh),absent_record,
+NZL,Australia,Nuclear,Generation (TWh),reported,0.0
+EGY,Africa_north,Nuclear,Capacity (GW),absent_record,
+ZAF,Africa_south,Nuclear,Capacity (GW),reported,1.93
+MAR,Africa_north,Nuclear,Capacity (GW),reported,0.0
+NGA,Africa_south,Nuclear,Capacity (GW),reported,0.0
+ETH,Africa_south,Nuclear,Capacity (GW),reported,0.0
+TUN,Africa_north,Nuclear,Capacity (GW),reported,0.0
+KEN,Africa_south,Nuclear,Capacity (GW),reported,0.0
+CHN,EastAsia,Nuclear,Capacity (GW),reported,62.48
+IND,India,Nuclear,Capacity (GW),reported,8.78
+JPN,EastAsia,Nuclear,Capacity (GW),reported,33.08
+KOR,EastAsia,Nuclear,Capacity (GW),reported,26.05
+IDN,SEAsia,Nuclear,Capacity (GW),absent_record,
+VNM,SEAsia,Nuclear,Capacity (GW),reported,0.0
+TWN,EastAsia,Nuclear,Capacity (GW),reported,0.0
+THA,SEAsia,Nuclear,Capacity (GW),absent_record,
+MYS,SEAsia,Nuclear,Capacity (GW),absent_record,
+PAK,India,Nuclear,Capacity (GW),reported,3.62
+PHL,SEAsia,Nuclear,Capacity (GW),reported,0.0
+KAZ,MiddleEast,Nuclear,Capacity (GW),absent_record,
+BGD,India,Nuclear,Capacity (GW),reported,0.0
+UZB,MiddleEast,Nuclear,Capacity (GW),reported,0.0
+SGP,SEAsia,Nuclear,Capacity (GW),absent_record,
+AZE,MiddleEast,Nuclear,Capacity (GW),reported,0.0
+KHM,SEAsia,Nuclear,Capacity (GW),absent_record,
+TJK,MiddleEast,Nuclear,Capacity (GW),reported,0.0
+LKA,India,Nuclear,Capacity (GW),absent_record,
+KGZ,MiddleEast,Nuclear,Capacity (GW),missing_value,
+GEO,MiddleEast,Nuclear,Capacity (GW),reported,0.0
+MNG,EastAsia,Nuclear,Capacity (GW),reported,0.0
+ARM,MiddleEast,Nuclear,Capacity (GW),reported,0.45
+RUS,Europe_east,Nuclear,Capacity (GW),reported,28.65
+DEU,Europe_west,Nuclear,Capacity (GW),missing_value,
+FRA,Europe_west,Nuclear,Capacity (GW),reported,61.4
+TUR,MiddleEast,Nuclear,Capacity (GW),missing_value,
+ITA,Europe_west,Nuclear,Capacity (GW),reported,0.0
+GBR,Europe_west,Nuclear,Capacity (GW),reported,5.88
+ESP,Europe_west,Nuclear,Capacity (GW),reported,7.12
+POL,Europe_east,Nuclear,Capacity (GW),reported,0.0
+NOR,Europe_west,Nuclear,Capacity (GW),reported,0.0
+SWE,Europe_west,Nuclear,Capacity (GW),reported,7.0
+NLD,Europe_west,Nuclear,Capacity (GW),reported,0.51
+FIN,Europe_west,Nuclear,Capacity (GW),reported,4.37
+BEL,Europe_west,Nuclear,Capacity (GW),reported,2.08
+AUT,Europe_west,Nuclear,Capacity (GW),reported,0.0
+CZE,Europe_east,Nuclear,Capacity (GW),reported,4.35
+CHE,Europe_west,Nuclear,Capacity (GW),reported,2.97
+PRT,Europe_west,Nuclear,Capacity (GW),reported,0.0
+GRC,Europe_east,Nuclear,Capacity (GW),reported,0.0
+ROU,Europe_east,Nuclear,Capacity (GW),reported,1.3
+HUN,Europe_east,Nuclear,Capacity (GW),reported,2.03
+BLR,Europe_east,Nuclear,Capacity (GW),reported,2.34
+DNK,Europe_west,Nuclear,Capacity (GW),reported,0.0
+SRB,Europe_east,Nuclear,Capacity (GW),reported,0.0
+IRL,Europe_west,Nuclear,Capacity (GW),reported,0.0
+BGR,Europe_east,Nuclear,Capacity (GW),reported,2.01
+SVK,Europe_east,Nuclear,Capacity (GW),reported,2.47
+HRV,Europe_east,Nuclear,Capacity (GW),reported,0.0
+ISL,Europe_west,Nuclear,Capacity (GW),missing_value,
+SVN,Europe_east,Nuclear,Capacity (GW),reported,0.7
+LTU,Europe_east,Nuclear,Capacity (GW),reported,0.0
+BIH,Europe_east,Nuclear,Capacity (GW),reported,0.0
+ALB,Europe_east,Nuclear,Capacity (GW),missing_value,
+EST,Europe_east,Nuclear,Capacity (GW),reported,0.0
+LVA,Europe_east,Nuclear,Capacity (GW),reported,0.0
+XKX,Europe_east,Nuclear,Capacity (GW),missing_value,
+MKD,Europe_east,Nuclear,Capacity (GW),reported,0.0
+LUX,Europe_west,Nuclear,Capacity (GW),reported,0.0
+MDA,Europe_east,Nuclear,Capacity (GW),reported,0.0
+CYP,MiddleEast,Nuclear,Capacity (GW),reported,0.0
+MNE,Europe_east,Nuclear,Capacity (GW),reported,0.0
+MLT,Europe_west,Nuclear,Capacity (GW),reported,0.0
+BRA,SA_south,Nuclear,Capacity (GW),reported,1.99
+MEX,North_America,Nuclear,Capacity (GW),reported,1.61
+ARG,SA_south,Nuclear,Capacity (GW),reported,1.75
+COL,SA_north,Nuclear,Capacity (GW),reported,0.0
+CHL,SA_south,Nuclear,Capacity (GW),reported,0.0
+PER,SA_north,Nuclear,Capacity (GW),reported,0.0
+ECU,SA_north,Nuclear,Capacity (GW),reported,0.0
+PRY,SA_south,Nuclear,Capacity (GW),reported,0.0
+DOM,SA_north,Nuclear,Capacity (GW),reported,0.0
+PRI,SA_north,Nuclear,Capacity (GW),reported,0.0
+URY,SA_south,Nuclear,Capacity (GW),reported,0.0
+BOL,SA_south,Nuclear,Capacity (GW),reported,0.0
+CRI,SA_north,Nuclear,Capacity (GW),reported,0.0
+SLV,SA_north,Nuclear,Capacity (GW),absent_record,
+SAU,MiddleEast,Nuclear,Capacity (GW),absent_record,
+IRN,MiddleEast,Nuclear,Capacity (GW),reported,1.02
+ARE,MiddleEast,Nuclear,Capacity (GW),missing_value,
+KWT,MiddleEast,Nuclear,Capacity (GW),reported,0.0
+ISR,MiddleEast,Nuclear,Capacity (GW),reported,0.0
+OMN,MiddleEast,Nuclear,Capacity (GW),reported,0.0
+USA,North_America,Nuclear,Capacity (GW),reported,96.89
+CAN,North_America,Nuclear,Capacity (GW),reported,12.67
+AUS,Australia,Nuclear,Capacity (GW),absent_record,
+NZL,Australia,Nuclear,Capacity (GW),reported,0.0
+EGY,Africa_north,Bioenergy,Generation (TWh),reported,0.0
+ZAF,Africa_south,Bioenergy,Generation (TWh),reported,0.47
+MAR,Africa_north,Bioenergy,Generation (TWh),reported,0.04
+NGA,Africa_south,Bioenergy,Generation (TWh),reported,0.06
+ETH,Africa_south,Bioenergy,Generation (TWh),reported,0.01
+TUN,Africa_north,Bioenergy,Generation (TWh),reported,0.0
+KEN,Africa_south,Bioenergy,Generation (TWh),reported,0.283
+CHN,EastAsia,Bioenergy,Generation (TWh),reported,136.642
+IND,India,Bioenergy,Generation (TWh),reported,25.739
+JPN,EastAsia,Bioenergy,Generation (TWh),reported,47.585
+KOR,EastAsia,Bioenergy,Generation (TWh),reported,20.302
+IDN,SEAsia,Bioenergy,Generation (TWh),reported,28.2
+VNM,SEAsia,Bioenergy,Generation (TWh),reported,1.184
+TWN,EastAsia,Bioenergy,Generation (TWh),reported,2.216
+THA,SEAsia,Bioenergy,Generation (TWh),reported,22.066
+MYS,SEAsia,Bioenergy,Generation (TWh),reported,1.701
+PAK,India,Bioenergy,Generation (TWh),reported,0.591
+PHL,SEAsia,Bioenergy,Generation (TWh),reported,1.461
+KAZ,MiddleEast,Bioenergy,Generation (TWh),reported,0.002
+BGD,India,Bioenergy,Generation (TWh),reported,0.0
+UZB,MiddleEast,Bioenergy,Generation (TWh),reported,0.0
+SGP,SEAsia,Bioenergy,Generation (TWh),reported,1.68
+AZE,MiddleEast,Bioenergy,Generation (TWh),reported,0.1
+KHM,SEAsia,Bioenergy,Generation (TWh),reported,0.06
+TJK,MiddleEast,Bioenergy,Generation (TWh),reported,0.0
+LKA,India,Bioenergy,Generation (TWh),reported,0.176
+KGZ,MiddleEast,Bioenergy,Generation (TWh),reported,0.0
+GEO,MiddleEast,Bioenergy,Generation (TWh),reported,0.0
+MNG,EastAsia,Bioenergy,Generation (TWh),reported,0.0
+ARM,MiddleEast,Bioenergy,Generation (TWh),reported,0.0
+RUS,Europe_east,Bioenergy,Generation (TWh),reported,0.883
+DEU,Europe_west,Bioenergy,Generation (TWh),reported,50.089
+FRA,Europe_west,Bioenergy,Generation (TWh),reported,10.255
+TUR,MiddleEast,Bioenergy,Generation (TWh),reported,8.48
+ITA,Europe_west,Bioenergy,Generation (TWh),reported,15.59
+GBR,Europe_west,Bioenergy,Generation (TWh),reported,40.932
+ESP,Europe_west,Bioenergy,Generation (TWh),reported,6.414
+POL,Europe_east,Bioenergy,Generation (TWh),reported,8.455
+NOR,Europe_west,Bioenergy,Generation (TWh),reported,0.24
+SWE,Europe_west,Bioenergy,Generation (TWh),reported,9.971
+NLD,Europe_west,Bioenergy,Generation (TWh),reported,6.851
+FIN,Europe_west,Bioenergy,Generation (TWh),reported,10.347
+BEL,Europe_west,Bioenergy,Generation (TWh),reported,3.682
+AUT,Europe_west,Bioenergy,Generation (TWh),reported,4.626
+CZE,Europe_east,Bioenergy,Generation (TWh),reported,6.065
+CHE,Europe_west,Bioenergy,Generation (TWh),reported,1.04
+PRT,Europe_west,Bioenergy,Generation (TWh),reported,3.383
+GRC,Europe_east,Bioenergy,Generation (TWh),reported,0.727
+ROU,Europe_east,Bioenergy,Generation (TWh),reported,0.476
+HUN,Europe_east,Bioenergy,Generation (TWh),reported,2.402
+BLR,Europe_east,Bioenergy,Generation (TWh),reported,0.55
+DNK,Europe_west,Bioenergy,Generation (TWh),reported,6.882
+SRB,Europe_east,Bioenergy,Generation (TWh),reported,0.386
+IRL,Europe_west,Bioenergy,Generation (TWh),reported,1.032
+BGR,Europe_east,Bioenergy,Generation (TWh),reported,1.685
+SVK,Europe_east,Bioenergy,Generation (TWh),reported,1.564
+HRV,Europe_east,Bioenergy,Generation (TWh),reported,1.004
+ISL,Europe_west,Bioenergy,Generation (TWh),reported,0.0
+SVN,Europe_east,Bioenergy,Generation (TWh),reported,0.284
+LTU,Europe_east,Bioenergy,Generation (TWh),reported,0.905
+BIH,Europe_east,Bioenergy,Generation (TWh),reported,0.04
+ALB,Europe_east,Bioenergy,Generation (TWh),reported,0.0
+EST,Europe_east,Bioenergy,Generation (TWh),reported,1.337
+LVA,Europe_east,Bioenergy,Generation (TWh),reported,0.578
+XKX,Europe_east,Bioenergy,Generation (TWh),reported,0.0
+MKD,Europe_east,Bioenergy,Generation (TWh),reported,0.054
+LUX,Europe_west,Bioenergy,Generation (TWh),reported,0.413
+MDA,Europe_east,Bioenergy,Generation (TWh),reported,0.019
+CYP,MiddleEast,Bioenergy,Generation (TWh),reported,0.052
+MNE,Europe_east,Bioenergy,Generation (TWh),reported,0.0
+MLT,Europe_west,Bioenergy,Generation (TWh),reported,0.012
+BRA,SA_south,Bioenergy,Generation (TWh),reported,61.596
+MEX,North_America,Bioenergy,Generation (TWh),reported,5.856
+ARG,SA_south,Bioenergy,Generation (TWh),reported,3.124
+COL,SA_north,Bioenergy,Generation (TWh),reported,2.332
+CHL,SA_south,Bioenergy,Generation (TWh),reported,5.03
+PER,SA_north,Bioenergy,Generation (TWh),reported,0.653
+ECU,SA_north,Bioenergy,Generation (TWh),reported,0.307
+PRY,SA_south,Bioenergy,Generation (TWh),reported,0.24
+DOM,SA_north,Bioenergy,Generation (TWh),reported,0.202
+PRI,SA_north,Bioenergy,Generation (TWh),reported,0.01
+URY,SA_south,Bioenergy,Generation (TWh),reported,2.971
+BOL,SA_south,Bioenergy,Generation (TWh),reported,0.436
+CRI,SA_north,Bioenergy,Generation (TWh),reported,0.056
+SLV,SA_north,Bioenergy,Generation (TWh),reported,0.793
+SAU,MiddleEast,Bioenergy,Generation (TWh),reported,0.0
+IRN,MiddleEast,Bioenergy,Generation (TWh),reported,0.034
+ARE,MiddleEast,Bioenergy,Generation (TWh),reported,0.753
+KWT,MiddleEast,Bioenergy,Generation (TWh),reported,0.0
+ISR,MiddleEast,Bioenergy,Generation (TWh),reported,0.16
+OMN,MiddleEast,Bioenergy,Generation (TWh),reported,0.0
+USA,North_America,Bioenergy,Generation (TWh),reported,46.19
+CAN,North_America,Bioenergy,Generation (TWh),reported,9.957
+AUS,Australia,Bioenergy,Generation (TWh),reported,3.105
+NZL,Australia,Bioenergy,Generation (TWh),reported,0.559
+EGY,Africa_north,Bioenergy,Capacity (GW),reported,0.13
+ZAF,Africa_south,Bioenergy,Capacity (GW),reported,0.26
+MAR,Africa_north,Bioenergy,Capacity (GW),reported,0.01
+NGA,Africa_south,Bioenergy,Capacity (GW),reported,0.02
+ETH,Africa_south,Bioenergy,Capacity (GW),reported,0.31
+TUN,Africa_north,Bioenergy,Capacity (GW),reported,0.0
+KEN,Africa_south,Bioenergy,Capacity (GW),reported,0.17
+CHN,EastAsia,Bioenergy,Capacity (GW),reported,18.77
+IND,India,Bioenergy,Capacity (GW),reported,10.96
+JPN,EastAsia,Bioenergy,Capacity (GW),reported,6.06
+KOR,EastAsia,Bioenergy,Capacity (GW),reported,2.71
+IDN,SEAsia,Bioenergy,Capacity (GW),missing_value,
+VNM,SEAsia,Bioenergy,Capacity (GW),reported,0.42
+TWN,EastAsia,Bioenergy,Capacity (GW),reported,0.08
+THA,SEAsia,Bioenergy,Capacity (GW),reported,4.31
+MYS,SEAsia,Bioenergy,Capacity (GW),reported,0.93
+PAK,India,Bioenergy,Capacity (GW),reported,0.43
+PHL,SEAsia,Bioenergy,Capacity (GW),reported,0.81
+KAZ,MiddleEast,Bioenergy,Capacity (GW),reported,0.0
+BGD,India,Bioenergy,Capacity (GW),reported,0.05
+UZB,MiddleEast,Bioenergy,Capacity (GW),reported,0.0
+SGP,SEAsia,Bioenergy,Capacity (GW),reported,0.05
+AZE,MiddleEast,Bioenergy,Capacity (GW),reported,0.0
+KHM,SEAsia,Bioenergy,Capacity (GW),reported,0.07
+TJK,MiddleEast,Bioenergy,Capacity (GW),reported,0.0
+LKA,India,Bioenergy,Capacity (GW),missing_value,
+KGZ,MiddleEast,Bioenergy,Capacity (GW),missing_value,
+GEO,MiddleEast,Bioenergy,Capacity (GW),reported,0.0
+MNG,EastAsia,Bioenergy,Capacity (GW),reported,0.0
+ARM,MiddleEast,Bioenergy,Capacity (GW),reported,0.0
+RUS,Europe_east,Bioenergy,Capacity (GW),reported,0.16
+DEU,Europe_west,Bioenergy,Capacity (GW),reported,8.98
+FRA,Europe_west,Bioenergy,Capacity (GW),reported,1.67
+TUR,MiddleEast,Bioenergy,Capacity (GW),reported,1.99
+ITA,Europe_west,Bioenergy,Capacity (GW),reported,2.96
+GBR,Europe_west,Bioenergy,Capacity (GW),reported,7.01
+ESP,Europe_west,Bioenergy,Capacity (GW),reported,1.16
+POL,Europe_east,Bioenergy,Capacity (GW),reported,1.02
+NOR,Europe_west,Bioenergy,Capacity (GW),reported,0.05
+SWE,Europe_west,Bioenergy,Capacity (GW),reported,3.19
+NLD,Europe_west,Bioenergy,Capacity (GW),reported,0.48
+FIN,Europe_west,Bioenergy,Capacity (GW),reported,3.66
+BEL,Europe_west,Bioenergy,Capacity (GW),reported,0.52
+AUT,Europe_west,Bioenergy,Capacity (GW),reported,0.96
+CZE,Europe_east,Bioenergy,Capacity (GW),reported,0.83
+CHE,Europe_west,Bioenergy,Capacity (GW),reported,0.08
+PRT,Europe_west,Bioenergy,Capacity (GW),reported,0.66
+GRC,Europe_east,Bioenergy,Capacity (GW),reported,0.18
+ROU,Europe_east,Bioenergy,Capacity (GW),reported,0.16
+HUN,Europe_east,Bioenergy,Capacity (GW),reported,0.62
+BLR,Europe_east,Bioenergy,Capacity (GW),reported,0.1
+DNK,Europe_west,Bioenergy,Capacity (GW),reported,1.79
+SRB,Europe_east,Bioenergy,Capacity (GW),reported,0.05
+IRL,Europe_west,Bioenergy,Capacity (GW),reported,0.16
+BGR,Europe_east,Bioenergy,Capacity (GW),reported,0.09
+SVK,Europe_east,Bioenergy,Capacity (GW),reported,0.34
+HRV,Europe_east,Bioenergy,Capacity (GW),reported,0.16
+ISL,Europe_west,Bioenergy,Capacity (GW),missing_value,
+SVN,Europe_east,Bioenergy,Capacity (GW),reported,0.07
+LTU,Europe_east,Bioenergy,Capacity (GW),reported,0.18
+BIH,Europe_east,Bioenergy,Capacity (GW),reported,0.01
+ALB,Europe_east,Bioenergy,Capacity (GW),missing_value,
+EST,Europe_east,Bioenergy,Capacity (GW),reported,0.98
+LVA,Europe_east,Bioenergy,Capacity (GW),reported,0.11
+XKX,Europe_east,Bioenergy,Capacity (GW),missing_value,
+MKD,Europe_east,Bioenergy,Capacity (GW),reported,0.01
+LUX,Europe_west,Bioenergy,Capacity (GW),reported,0.08
+MDA,Europe_east,Bioenergy,Capacity (GW),reported,0.01
+CYP,MiddleEast,Bioenergy,Capacity (GW),reported,0.01
+MNE,Europe_east,Bioenergy,Capacity (GW),reported,0.0
+MLT,Europe_west,Bioenergy,Capacity (GW),reported,0.0
+BRA,SA_south,Bioenergy,Capacity (GW),reported,18.36
+MEX,North_America,Bioenergy,Capacity (GW),reported,0.89
+ARG,SA_south,Bioenergy,Capacity (GW),reported,0.43
+COL,SA_north,Bioenergy,Capacity (GW),reported,0.42
+CHL,SA_south,Bioenergy,Capacity (GW),reported,0.77
+PER,SA_north,Bioenergy,Capacity (GW),reported,0.24
+ECU,SA_north,Bioenergy,Capacity (GW),reported,0.17
+PRY,SA_south,Bioenergy,Capacity (GW),reported,0.02
+DOM,SA_north,Bioenergy,Capacity (GW),reported,0.08
+PRI,SA_north,Bioenergy,Capacity (GW),reported,0.0
+URY,SA_south,Bioenergy,Capacity (GW),reported,0.74
+BOL,SA_south,Bioenergy,Capacity (GW),reported,0.26
+CRI,SA_north,Bioenergy,Capacity (GW),reported,0.08
+SLV,SA_north,Bioenergy,Capacity (GW),missing_value,
+SAU,MiddleEast,Bioenergy,Capacity (GW),missing_value,
+IRN,MiddleEast,Bioenergy,Capacity (GW),reported,0.02
+ARE,MiddleEast,Bioenergy,Capacity (GW),missing_value,
+KWT,MiddleEast,Bioenergy,Capacity (GW),missing_value,
+ISR,MiddleEast,Bioenergy,Capacity (GW),reported,0.05
+OMN,MiddleEast,Bioenergy,Capacity (GW),reported,0.0
+USA,North_America,Bioenergy,Capacity (GW),reported,9.72
+CAN,North_America,Bioenergy,Capacity (GW),reported,2.67
+AUS,Australia,Bioenergy,Capacity (GW),reported,0.87
+NZL,Australia,Bioenergy,Capacity (GW),reported,0.13
+EGY,Africa_north,Other renewables,Generation (TWh),absent_record,
+ZAF,Africa_south,Other renewables,Generation (TWh),absent_record,
+MAR,Africa_north,Other renewables,Generation (TWh),reported,0.0
+NGA,Africa_south,Other renewables,Generation (TWh),reported,0.0
+ETH,Africa_south,Other renewables,Generation (TWh),reported,0.03
+TUN,Africa_north,Other renewables,Generation (TWh),reported,0.0
+KEN,Africa_south,Other renewables,Generation (TWh),reported,6.442
+CHN,EastAsia,Other renewables,Generation (TWh),absent_record,
+IND,India,Other renewables,Generation (TWh),absent_record,
+JPN,EastAsia,Other renewables,Generation (TWh),absent_record,
+KOR,EastAsia,Other renewables,Generation (TWh),absent_record,
+IDN,SEAsia,Other renewables,Generation (TWh),reported,17.748
+VNM,SEAsia,Other renewables,Generation (TWh),absent_record,
+TWN,EastAsia,Other renewables,Generation (TWh),absent_record,
+THA,SEAsia,Other renewables,Generation (TWh),absent_record,
+MYS,SEAsia,Other renewables,Generation (TWh),absent_record,
+PAK,India,Other renewables,Generation (TWh),absent_record,
+PHL,SEAsia,Other renewables,Generation (TWh),reported,10.099
+KAZ,MiddleEast,Other renewables,Generation (TWh),absent_record,
+BGD,India,Other renewables,Generation (TWh),reported,0.0
+UZB,MiddleEast,Other renewables,Generation (TWh),reported,0.0
+SGP,SEAsia,Other renewables,Generation (TWh),absent_record,
+AZE,MiddleEast,Other renewables,Generation (TWh),reported,0.0
+KHM,SEAsia,Other renewables,Generation (TWh),absent_record,
+TJK,MiddleEast,Other renewables,Generation (TWh),reported,0.0
+LKA,India,Other renewables,Generation (TWh),reported,0.04
+KGZ,MiddleEast,Other renewables,Generation (TWh),reported,0.0
+GEO,MiddleEast,Other renewables,Generation (TWh),reported,0.0
+MNG,EastAsia,Other renewables,Generation (TWh),reported,0.0
+ARM,MiddleEast,Other renewables,Generation (TWh),reported,0.0
+RUS,Europe_east,Other renewables,Generation (TWh),absent_record,
+DEU,Europe_west,Other renewables,Generation (TWh),reported,0.227
+FRA,Europe_west,Other renewables,Generation (TWh),reported,0.57
+TUR,MiddleEast,Other renewables,Generation (TWh),reported,10.65
+ITA,Europe_west,Other renewables,Generation (TWh),reported,5.67
+GBR,Europe_west,Other renewables,Generation (TWh),absent_record,
+ESP,Europe_west,Other renewables,Generation (TWh),reported,0.009
+POL,Europe_east,Other renewables,Generation (TWh),reported,0.277
+NOR,Europe_west,Other renewables,Generation (TWh),reported,0.128
+SWE,Europe_west,Other renewables,Generation (TWh),reported,0.0
+NLD,Europe_west,Other renewables,Generation (TWh),reported,0.0
+FIN,Europe_west,Other renewables,Generation (TWh),reported,0.123
+BEL,Europe_west,Other renewables,Generation (TWh),reported,0.0
+AUT,Europe_west,Other renewables,Generation (TWh),reported,0.0
+CZE,Europe_east,Other renewables,Generation (TWh),reported,0.0
+CHE,Europe_west,Other renewables,Generation (TWh),reported,1.04
+PRT,Europe_west,Other renewables,Generation (TWh),reported,0.2
+GRC,Europe_east,Other renewables,Generation (TWh),reported,0.0
+ROU,Europe_east,Other renewables,Generation (TWh),reported,0.0
+HUN,Europe_east,Other renewables,Generation (TWh),reported,0.023
+BLR,Europe_east,Other renewables,Generation (TWh),reported,0.0
+DNK,Europe_west,Other renewables,Generation (TWh),reported,0.0
+SRB,Europe_east,Other renewables,Generation (TWh),reported,0.0
+IRL,Europe_west,Other renewables,Generation (TWh),reported,0.0
+BGR,Europe_east,Other renewables,Generation (TWh),reported,0.0
+SVK,Europe_east,Other renewables,Generation (TWh),reported,0.0
+HRV,Europe_east,Other renewables,Generation (TWh),reported,0.013
+ISL,Europe_west,Other renewables,Generation (TWh),reported,5.235
+SVN,Europe_east,Other renewables,Generation (TWh),reported,0.0
+LTU,Europe_east,Other renewables,Generation (TWh),reported,0.0
+BIH,Europe_east,Other renewables,Generation (TWh),reported,0.0
+ALB,Europe_east,Other renewables,Generation (TWh),reported,0.0
+EST,Europe_east,Other renewables,Generation (TWh),reported,0.0
+LVA,Europe_east,Other renewables,Generation (TWh),reported,0.0
+XKX,Europe_east,Other renewables,Generation (TWh),reported,0.0
+MKD,Europe_east,Other renewables,Generation (TWh),reported,0.0
+LUX,Europe_west,Other renewables,Generation (TWh),reported,0.0
+MDA,Europe_east,Other renewables,Generation (TWh),reported,0.0
+CYP,MiddleEast,Other renewables,Generation (TWh),reported,0.0
+MNE,Europe_east,Other renewables,Generation (TWh),reported,0.0
+MLT,Europe_west,Other renewables,Generation (TWh),reported,0.0
+BRA,SA_south,Other renewables,Generation (TWh),absent_record,
+MEX,North_America,Other renewables,Generation (TWh),absent_record,
+ARG,SA_south,Other renewables,Generation (TWh),absent_record,
+COL,SA_north,Other renewables,Generation (TWh),reported,0.0
+CHL,SA_south,Other renewables,Generation (TWh),reported,0.27
+PER,SA_north,Other renewables,Generation (TWh),reported,0.0
+ECU,SA_north,Other renewables,Generation (TWh),reported,0.0
+PRY,SA_south,Other renewables,Generation (TWh),reported,0.0
+DOM,SA_north,Other renewables,Generation (TWh),reported,0.0
+PRI,SA_north,Other renewables,Generation (TWh),reported,0.0
+URY,SA_south,Other renewables,Generation (TWh),reported,0.0
+BOL,SA_south,Other renewables,Generation (TWh),reported,0.0
+CRI,SA_north,Other renewables,Generation (TWh),reported,1.533
+SLV,SA_north,Other renewables,Generation (TWh),reported,1.587
+SAU,MiddleEast,Other renewables,Generation (TWh),absent_record,
+IRN,MiddleEast,Other renewables,Generation (TWh),absent_record,
+ARE,MiddleEast,Other renewables,Generation (TWh),absent_record,
+KWT,MiddleEast,Other renewables,Generation (TWh),reported,0.0
+ISR,MiddleEast,Other renewables,Generation (TWh),reported,0.0
+OMN,MiddleEast,Other renewables,Generation (TWh),reported,0.0
+USA,North_America,Other renewables,Generation (TWh),reported,17.7
+CAN,North_America,Other renewables,Generation (TWh),absent_record,
+AUS,Australia,Other renewables,Generation (TWh),absent_record,
+NZL,Australia,Other renewables,Generation (TWh),reported,9.761
+EGY,Africa_north,Other renewables,Capacity (GW),absent_record,
+ZAF,Africa_south,Other renewables,Capacity (GW),absent_record,
+MAR,Africa_north,Other renewables,Capacity (GW),reported,0.0
+NGA,Africa_south,Other renewables,Capacity (GW),reported,0.0
+ETH,Africa_south,Other renewables,Capacity (GW),reported,0.03
+TUN,Africa_north,Other renewables,Capacity (GW),reported,0.0
+KEN,Africa_south,Other renewables,Capacity (GW),reported,0.0
+CHN,EastAsia,Other renewables,Capacity (GW),absent_record,
+IND,India,Other renewables,Capacity (GW),absent_record,
+JPN,EastAsia,Other renewables,Capacity (GW),absent_record,
+KOR,EastAsia,Other renewables,Capacity (GW),absent_record,
+IDN,SEAsia,Other renewables,Capacity (GW),missing_value,
+VNM,SEAsia,Other renewables,Capacity (GW),absent_record,
+TWN,EastAsia,Other renewables,Capacity (GW),absent_record,
+THA,SEAsia,Other renewables,Capacity (GW),absent_record,
+MYS,SEAsia,Other renewables,Capacity (GW),absent_record,
+PAK,India,Other renewables,Capacity (GW),absent_record,
+PHL,SEAsia,Other renewables,Capacity (GW),reported,0.0
+KAZ,MiddleEast,Other renewables,Capacity (GW),absent_record,
+BGD,India,Other renewables,Capacity (GW),reported,0.0
+UZB,MiddleEast,Other renewables,Capacity (GW),reported,0.0
+SGP,SEAsia,Other renewables,Capacity (GW),absent_record,
+AZE,MiddleEast,Other renewables,Capacity (GW),reported,0.04
+KHM,SEAsia,Other renewables,Capacity (GW),absent_record,
+TJK,MiddleEast,Other renewables,Capacity (GW),reported,0.0
+LKA,India,Other renewables,Capacity (GW),reported,0.0
+KGZ,MiddleEast,Other renewables,Capacity (GW),reported,0.0
+GEO,MiddleEast,Other renewables,Capacity (GW),reported,0.0
+MNG,EastAsia,Other renewables,Capacity (GW),reported,0.0
+ARM,MiddleEast,Other renewables,Capacity (GW),reported,0.0
+RUS,Europe_east,Other renewables,Capacity (GW),absent_record,
+DEU,Europe_west,Other renewables,Capacity (GW),reported,1.09
+FRA,Europe_west,Other renewables,Capacity (GW),reported,0.75
+TUR,MiddleEast,Other renewables,Capacity (GW),reported,0.01
+ITA,Europe_west,Other renewables,Capacity (GW),reported,0.44
+GBR,Europe_west,Other renewables,Capacity (GW),absent_record,
+ESP,Europe_west,Other renewables,Capacity (GW),reported,0.15
+POL,Europe_east,Other renewables,Capacity (GW),reported,0.19
+NOR,Europe_west,Other renewables,Capacity (GW),reported,0.05
+SWE,Europe_west,Other renewables,Capacity (GW),reported,0.48
+NLD,Europe_west,Other renewables,Capacity (GW),reported,0.4
+FIN,Europe_west,Other renewables,Capacity (GW),reported,0.11
+BEL,Europe_west,Other renewables,Capacity (GW),reported,0.21
+AUT,Europe_west,Other renewables,Capacity (GW),reported,0.22
+CZE,Europe_east,Other renewables,Capacity (GW),reported,0.03
+CHE,Europe_west,Other renewables,Capacity (GW),reported,0.2
+PRT,Europe_west,Other renewables,Capacity (GW),reported,0.04
+GRC,Europe_east,Other renewables,Capacity (GW),reported,0.0
+ROU,Europe_east,Other renewables,Capacity (GW),reported,0.0
+HUN,Europe_east,Other renewables,Capacity (GW),reported,0.02
+BLR,Europe_east,Other renewables,Capacity (GW),reported,0.0
+DNK,Europe_west,Other renewables,Capacity (GW),reported,0.17
+SRB,Europe_east,Other renewables,Capacity (GW),reported,0.02
+IRL,Europe_west,Other renewables,Capacity (GW),reported,0.04
+BGR,Europe_east,Other renewables,Capacity (GW),reported,0.0
+SVK,Europe_east,Other renewables,Capacity (GW),reported,0.01
+HRV,Europe_east,Other renewables,Capacity (GW),reported,0.0
+ISL,Europe_west,Other renewables,Capacity (GW),missing_value,
+SVN,Europe_east,Other renewables,Capacity (GW),missing_value,
+LTU,Europe_east,Other renewables,Capacity (GW),reported,0.02
+BIH,Europe_east,Other renewables,Capacity (GW),reported,0.0
+ALB,Europe_east,Other renewables,Capacity (GW),missing_value,
+EST,Europe_east,Other renewables,Capacity (GW),reported,0.01
+LVA,Europe_east,Other renewables,Capacity (GW),reported,0.0
+XKX,Europe_east,Other renewables,Capacity (GW),missing_value,
+MKD,Europe_east,Other renewables,Capacity (GW),reported,0.0
+LUX,Europe_west,Other renewables,Capacity (GW),reported,0.01
+MDA,Europe_east,Other renewables,Capacity (GW),reported,0.0
+CYP,MiddleEast,Other renewables,Capacity (GW),reported,0.0
+MNE,Europe_east,Other renewables,Capacity (GW),reported,0.0
+MLT,Europe_west,Other renewables,Capacity (GW),reported,0.0
+BRA,SA_south,Other renewables,Capacity (GW),absent_record,
+MEX,North_America,Other renewables,Capacity (GW),absent_record,
+ARG,SA_south,Other renewables,Capacity (GW),absent_record,
+COL,SA_north,Other renewables,Capacity (GW),reported,0.0
+CHL,SA_south,Other renewables,Capacity (GW),reported,0.0
+PER,SA_north,Other renewables,Capacity (GW),reported,0.0
+ECU,SA_north,Other renewables,Capacity (GW),reported,0.0
+PRY,SA_south,Other renewables,Capacity (GW),reported,0.0
+DOM,SA_north,Other renewables,Capacity (GW),reported,0.0
+PRI,SA_north,Other renewables,Capacity (GW),reported,0.0
+URY,SA_south,Other renewables,Capacity (GW),reported,0.0
+BOL,SA_south,Other renewables,Capacity (GW),reported,0.0
+CRI,SA_north,Other renewables,Capacity (GW),reported,0.0
+SLV,SA_north,Other renewables,Capacity (GW),missing_value,
+SAU,MiddleEast,Other renewables,Capacity (GW),absent_record,
+IRN,MiddleEast,Other renewables,Capacity (GW),absent_record,
+ARE,MiddleEast,Other renewables,Capacity (GW),absent_record,
+KWT,MiddleEast,Other renewables,Capacity (GW),reported,0.0
+ISR,MiddleEast,Other renewables,Capacity (GW),reported,0.0
+OMN,MiddleEast,Other renewables,Capacity (GW),reported,0.0
+USA,North_America,Other renewables,Capacity (GW),reported,0.89
+CAN,North_America,Other renewables,Capacity (GW),absent_record,
+AUS,Australia,Other renewables,Capacity (GW),absent_record,
+NZL,Australia,Other renewables,Capacity (GW),reported,0.0
+EGY,Africa_north,Solar,Generation (TWh),reported,8.527
+ZAF,Africa_south,Solar,Generation (TWh),reported,19.537
+MAR,Africa_north,Solar,Generation (TWh),reported,4.74
+NGA,Africa_south,Solar,Generation (TWh),reported,3.184
+ETH,Africa_south,Solar,Generation (TWh),reported,0.142
+TUN,Africa_north,Solar,Generation (TWh),reported,1.305
+KEN,Africa_south,Solar,Generation (TWh),reported,1.928
+CHN,EastAsia,Solar,Generation (TWh),reported,1173.24
+IND,India,Solar,Generation (TWh),reported,206.101
+JPN,EastAsia,Solar,Generation (TWh),reported,110.787
+KOR,EastAsia,Solar,Generation (TWh),reported,37.861
+IDN,SEAsia,Solar,Generation (TWh),reported,1.592
+VNM,SEAsia,Solar,Generation (TWh),reported,33.848
+TWN,EastAsia,Solar,Generation (TWh),reported,15.975
+THA,SEAsia,Solar,Generation (TWh),reported,9.99
+MYS,SEAsia,Solar,Generation (TWh),reported,8.251
+PAK,India,Solar,Generation (TWh),reported,36.222
+PHL,SEAsia,Solar,Generation (TWh),reported,9.193
+KAZ,MiddleEast,Solar,Generation (TWh),reported,2.282
+BGD,India,Solar,Generation (TWh),reported,2.501
+UZB,MiddleEast,Solar,Generation (TWh),reported,6.814
+SGP,SEAsia,Solar,Generation (TWh),reported,1.637
+AZE,MiddleEast,Solar,Generation (TWh),reported,0.453
+KHM,SEAsia,Solar,Generation (TWh),reported,1.89
+TJK,MiddleEast,Solar,Generation (TWh),reported,0.025
+LKA,India,Solar,Generation (TWh),reported,2.459
+KGZ,MiddleEast,Solar,Generation (TWh),reported,0.079
+GEO,MiddleEast,Solar,Generation (TWh),reported,0.737
+MNG,EastAsia,Solar,Generation (TWh),reported,0.45
+ARM,MiddleEast,Solar,Generation (TWh),reported,0.833
+RUS,Europe_east,Solar,Generation (TWh),reported,2.94
+DEU,Europe_west,Solar,Generation (TWh),reported,89.704
+FRA,Europe_west,Solar,Generation (TWh),reported,32.013
+TUR,MiddleEast,Solar,Generation (TWh),reported,37.25
+ITA,Europe_west,Solar,Generation (TWh),reported,44.641
+GBR,Europe_west,Solar,Generation (TWh),reported,19.399
+ESP,Europe_west,Solar,Generation (TWh),reported,63.032
+POL,Europe_east,Solar,Generation (TWh),reported,19.543
+NOR,Europe_west,Solar,Generation (TWh),reported,0.731
+SWE,Europe_west,Solar,Generation (TWh),reported,4.444
+NLD,Europe_west,Solar,Generation (TWh),reported,28.507
+FIN,Europe_west,Solar,Generation (TWh),reported,0.978
+BEL,Europe_west,Solar,Generation (TWh),reported,10.434
+AUT,Europe_west,Solar,Generation (TWh),reported,10.304
+CZE,Europe_east,Solar,Generation (TWh),reported,4.392
+CHE,Europe_west,Solar,Generation (TWh),reported,7.883
+PRT,Europe_west,Solar,Generation (TWh),reported,8.854
+GRC,Europe_east,Solar,Generation (TWh),reported,11.38
+ROU,Europe_east,Solar,Generation (TWh),reported,4.96
+HUN,Europe_east,Solar,Generation (TWh),reported,10.883
+BLR,Europe_east,Solar,Generation (TWh),reported,0.295
+DNK,Europe_west,Solar,Generation (TWh),reported,4.499
+SRB,Europe_east,Solar,Generation (TWh),reported,0.478
+IRL,Europe_west,Solar,Generation (TWh),reported,1.458
+BGR,Europe_east,Solar,Generation (TWh),reported,6.933
+SVK,Europe_east,Solar,Generation (TWh),reported,0.716
+HRV,Europe_east,Solar,Generation (TWh),reported,1.314
+ISL,Europe_west,Solar,Generation (TWh),reported,0.01
+SVN,Europe_east,Solar,Generation (TWh),reported,1.505
+LTU,Europe_east,Solar,Generation (TWh),reported,1.65
+BIH,Europe_east,Solar,Generation (TWh),reported,0.684
+ALB,Europe_east,Solar,Generation (TWh),reported,0.964
+EST,Europe_east,Solar,Generation (TWh),reported,1.163
+LVA,Europe_east,Solar,Generation (TWh),reported,0.82
+XKX,Europe_east,Solar,Generation (TWh),reported,0.024
+MKD,Europe_east,Solar,Generation (TWh),reported,1.307
+LUX,Europe_west,Solar,Generation (TWh),reported,0.659
+MDA,Europe_east,Solar,Generation (TWh),reported,0.646
+CYP,MiddleEast,Solar,Generation (TWh),reported,1.187
+MNE,Europe_east,Solar,Generation (TWh),reported,0.076
+MLT,Europe_west,Solar,Generation (TWh),reported,0.355
+BRA,SA_south,Solar,Generation (TWh),reported,88.016
+MEX,North_America,Solar,Generation (TWh),reported,27.143
+ARG,SA_south,Solar,Generation (TWh),reported,5.532
+COL,SA_north,Solar,Generation (TWh),reported,5.397
+CHL,SA_south,Solar,Generation (TWh),reported,22.18
+PER,SA_north,Solar,Generation (TWh),reported,2.679
+ECU,SA_north,Solar,Generation (TWh),reported,0.2
+PRY,SA_south,Solar,Generation (TWh),reported,0.049
+DOM,SA_north,Solar,Generation (TWh),reported,4.526
+PRI,SA_north,Solar,Generation (TWh),reported,1.384
+URY,SA_south,Solar,Generation (TWh),reported,0.624
+BOL,SA_south,Solar,Generation (TWh),reported,0.407
+CRI,SA_north,Solar,Generation (TWh),reported,0.104
+SLV,SA_north,Solar,Generation (TWh),reported,1.854
+SAU,MiddleEast,Solar,Generation (TWh),reported,21.38
+IRN,MiddleEast,Solar,Generation (TWh),reported,2.518
+ARE,MiddleEast,Solar,Generation (TWh),reported,18.204
+KWT,MiddleEast,Solar,Generation (TWh),reported,0.251
+ISR,MiddleEast,Solar,Generation (TWh),reported,13.28
+OMN,MiddleEast,Solar,Generation (TWh),reported,6.508
+USA,North_America,Solar,Generation (TWh),reported,388.82
+CAN,North_America,Solar,Generation (TWh),reported,9.036
+AUS,Australia,Solar,Generation (TWh),reported,58.381
+NZL,Australia,Solar,Generation (TWh),reported,0.796
+EGY,Africa_north,Solar,Capacity (GW),reported,3.27
+ZAF,Africa_south,Solar,Capacity (GW),reported,11.26
+MAR,Africa_north,Solar,Capacity (GW),reported,1.09
+NGA,Africa_south,Solar,Capacity (GW),reported,0.28
+ETH,Africa_south,Solar,Capacity (GW),reported,0.02
+TUN,Africa_north,Solar,Capacity (GW),reported,0.89
+KEN,Africa_south,Solar,Capacity (GW),reported,0.55
+CHN,EastAsia,Solar,Capacity (GW),reported,1202.18
+IND,India,Solar,Capacity (GW),reported,135.5
+JPN,EastAsia,Solar,Capacity (GW),reported,92.21
+KOR,EastAsia,Solar,Capacity (GW),reported,30.35
+IDN,SEAsia,Solar,Capacity (GW),missing_value,
+VNM,SEAsia,Solar,Capacity (GW),missing_value,
+TWN,EastAsia,Solar,Capacity (GW),reported,15.47
+THA,SEAsia,Solar,Capacity (GW),reported,6.84
+MYS,SEAsia,Solar,Capacity (GW),reported,3.07
+PAK,India,Solar,Capacity (GW),reported,3.72
+PHL,SEAsia,Solar,Capacity (GW),reported,3.89
+KAZ,MiddleEast,Solar,Capacity (GW),reported,1.33
+BGD,India,Solar,Capacity (GW),reported,1.15
+UZB,MiddleEast,Solar,Capacity (GW),reported,5.93
+SGP,SEAsia,Solar,Capacity (GW),reported,1.52
+AZE,MiddleEast,Solar,Capacity (GW),reported,0.28
+KHM,SEAsia,Solar,Capacity (GW),reported,1.48
+TJK,MiddleEast,Solar,Capacity (GW),reported,0.0
+LKA,India,Solar,Capacity (GW),missing_value,
+KGZ,MiddleEast,Solar,Capacity (GW),missing_value,
+GEO,MiddleEast,Solar,Capacity (GW),reported,0.32
+MNG,EastAsia,Solar,Capacity (GW),reported,0.13
+ARM,MiddleEast,Solar,Capacity (GW),reported,0.71
+RUS,Europe_east,Solar,Capacity (GW),reported,2.43
+DEU,Europe_west,Solar,Capacity (GW),reported,106.27
+FRA,Europe_west,Solar,Capacity (GW),reported,31.23
+TUR,MiddleEast,Solar,Capacity (GW),reported,25.47
+ITA,Europe_west,Solar,Capacity (GW),reported,41.19
+GBR,Europe_west,Solar,Capacity (GW),reported,21.66
+ESP,Europe_west,Solar,Capacity (GW),reported,47.21
+POL,Europe_east,Solar,Capacity (GW),reported,25.42
+NOR,Europe_west,Solar,Capacity (GW),reported,0.9
+SWE,Europe_west,Solar,Capacity (GW),reported,5.5
+NLD,Europe_west,Solar,Capacity (GW),reported,25.88
+FIN,Europe_west,Solar,Capacity (GW),reported,1.57
+BEL,Europe_west,Solar,Capacity (GW),reported,10.4
+AUT,Europe_west,Solar,Capacity (GW),reported,10.3
+CZE,Europe_east,Solar,Capacity (GW),reported,4.54
+CHE,Europe_west,Solar,Capacity (GW),reported,9.11
+PRT,Europe_west,Solar,Capacity (GW),reported,6.95
+GRC,Europe_east,Solar,Capacity (GW),reported,11.08
+ROU,Europe_east,Solar,Capacity (GW),reported,6.24
+HUN,Europe_east,Solar,Capacity (GW),reported,8.18
+BLR,Europe_east,Solar,Capacity (GW),reported,0.28
+DNK,Europe_west,Solar,Capacity (GW),reported,5.05
+SRB,Europe_east,Solar,Capacity (GW),reported,0.43
+IRL,Europe_west,Solar,Capacity (GW),reported,2.49
+BGR,Europe_east,Solar,Capacity (GW),reported,5.91
+SVK,Europe_east,Solar,Capacity (GW),reported,1.03
+HRV,Europe_east,Solar,Capacity (GW),reported,1.32
+ISL,Europe_west,Solar,Capacity (GW),missing_value,
+SVN,Europe_east,Solar,Capacity (GW),reported,1.57
+LTU,Europe_east,Solar,Capacity (GW),reported,3.3
+BIH,Europe_east,Solar,Capacity (GW),reported,0.67
+ALB,Europe_east,Solar,Capacity (GW),missing_value,
+EST,Europe_east,Solar,Capacity (GW),reported,0.98
+LVA,Europe_east,Solar,Capacity (GW),reported,0.92
+XKX,Europe_east,Solar,Capacity (GW),missing_value,
+MKD,Europe_east,Solar,Capacity (GW),reported,1.06
+LUX,Europe_west,Solar,Capacity (GW),reported,0.77
+MDA,Europe_east,Solar,Capacity (GW),reported,0.71
+CYP,MiddleEast,Solar,Capacity (GW),reported,0.86
+MNE,Europe_east,Solar,Capacity (GW),reported,0.1
+MLT,Europe_west,Solar,Capacity (GW),reported,0.25
+BRA,SA_south,Solar,Capacity (GW),reported,64.69
+MEX,North_America,Solar,Capacity (GW),reported,12.93
+ARG,SA_south,Solar,Capacity (GW),reported,2.59
+COL,SA_north,Solar,Capacity (GW),reported,1.73
+CHL,SA_south,Solar,Capacity (GW),reported,12.14
+PER,SA_north,Solar,Capacity (GW),reported,1.02
+ECU,SA_north,Solar,Capacity (GW),reported,0.13
+PRY,SA_south,Solar,Capacity (GW),reported,0.0
+DOM,SA_north,Solar,Capacity (GW),reported,2.08
+PRI,SA_north,Solar,Capacity (GW),reported,1.36
+URY,SA_south,Solar,Capacity (GW),reported,0.34
+BOL,SA_south,Solar,Capacity (GW),reported,0.19
+CRI,SA_north,Solar,Capacity (GW),reported,0.08
+SLV,SA_north,Solar,Capacity (GW),missing_value,
+SAU,MiddleEast,Solar,Capacity (GW),missing_value,
+IRN,MiddleEast,Solar,Capacity (GW),reported,1.78
+ARE,MiddleEast,Solar,Capacity (GW),missing_value,
+KWT,MiddleEast,Solar,Capacity (GW),reported,0.1
+ISR,MiddleEast,Solar,Capacity (GW),reported,7.36
+OMN,MiddleEast,Solar,Capacity (GW),reported,1.67
+USA,North_America,Solar,Capacity (GW),reported,211.61
+CAN,North_America,Solar,Capacity (GW),reported,5.93
+AUS,Australia,Solar,Capacity (GW),reported,41.07
+NZL,Australia,Solar,Capacity (GW),reported,0.84
+EGY,Africa_north,Wind,Generation (TWh),reported,9.928
+ZAF,Africa_south,Wind,Generation (TWh),reported,11.31
+MAR,Africa_north,Wind,Generation (TWh),reported,6.717
+NGA,Africa_south,Wind,Generation (TWh),reported,0.0
+ETH,Africa_south,Wind,Generation (TWh),reported,1.1
+TUN,Africa_north,Wind,Generation (TWh),reported,0.292
+KEN,Africa_south,Wind,Generation (TWh),reported,2.321
+CHN,EastAsia,Wind,Generation (TWh),reported,1127.92
+IND,India,Wind,Generation (TWh),reported,104.007
+JPN,EastAsia,Wind,Generation (TWh),reported,12.837
+KOR,EastAsia,Wind,Generation (TWh),reported,3.666
+IDN,SEAsia,Wind,Generation (TWh),reported,0.384
+VNM,SEAsia,Wind,Generation (TWh),reported,14.654
+TWN,EastAsia,Wind,Generation (TWh),reported,12.202
+THA,SEAsia,Wind,Generation (TWh),reported,3.562
+MYS,SEAsia,Wind,Generation (TWh),reported,0.0
+PAK,India,Wind,Generation (TWh),reported,3.743
+PHL,SEAsia,Wind,Generation (TWh),reported,1.464
+KAZ,MiddleEast,Wind,Generation (TWh),reported,5.082
+BGD,India,Wind,Generation (TWh),reported,0.0
+UZB,MiddleEast,Wind,Generation (TWh),reported,4.0
+SGP,SEAsia,Wind,Generation (TWh),absent_record,
+AZE,MiddleEast,Wind,Generation (TWh),reported,0.088
+KHM,SEAsia,Wind,Generation (TWh),absent_record,
+TJK,MiddleEast,Wind,Generation (TWh),reported,0.0
+LKA,India,Wind,Generation (TWh),reported,0.448
+KGZ,MiddleEast,Wind,Generation (TWh),reported,0.0
+GEO,MiddleEast,Wind,Generation (TWh),reported,0.092
+MNG,EastAsia,Wind,Generation (TWh),reported,0.551
+ARM,MiddleEast,Wind,Generation (TWh),reported,0.0
+RUS,Europe_east,Wind,Generation (TWh),reported,3.888
+DEU,Europe_west,Wind,Generation (TWh),reported,132.272
+FRA,Europe_west,Wind,Generation (TWh),reported,50.735
+TUR,MiddleEast,Wind,Generation (TWh),reported,39.42
+ITA,Europe_west,Wind,Generation (TWh),reported,21.469
+GBR,Europe_west,Wind,Generation (TWh),reported,86.44
+ESP,Europe_west,Wind,Generation (TWh),reported,58.779
+POL,Europe_east,Wind,Generation (TWh),reported,23.958
+NOR,Europe_west,Wind,Generation (TWh),reported,13.555
+SWE,Europe_west,Wind,Generation (TWh),reported,38.89
+NLD,Europe_west,Wind,Generation (TWh),reported,33.705
+FIN,Europe_west,Wind,Generation (TWh),reported,22.629
+BEL,Europe_west,Wind,Generation (TWh),reported,13.432
+AUT,Europe_west,Wind,Generation (TWh),reported,8.321
+CZE,Europe_east,Wind,Generation (TWh),reported,0.599
+CHE,Europe_west,Wind,Generation (TWh),reported,0.152
+PRT,Europe_west,Wind,Generation (TWh),reported,13.704
+GRC,Europe_east,Wind,Generation (TWh),reported,12.098
+ROU,Europe_east,Wind,Generation (TWh),reported,5.974
+HUN,Europe_east,Wind,Generation (TWh),reported,0.595
+BLR,Europe_east,Wind,Generation (TWh),reported,0.2
+DNK,Europe_west,Wind,Generation (TWh),reported,19.047
+SRB,Europe_east,Wind,Generation (TWh),reported,1.483
+IRL,Europe_west,Wind,Generation (TWh),reported,11.774
+BGR,Europe_east,Wind,Generation (TWh),reported,1.345
+SVK,Europe_east,Wind,Generation (TWh),reported,0.0
+HRV,Europe_east,Wind,Generation (TWh),reported,3.123
+ISL,Europe_west,Wind,Generation (TWh),reported,0.008
+SVN,Europe_east,Wind,Generation (TWh),reported,0.012
+LTU,Europe_east,Wind,Generation (TWh),reported,3.977
+BIH,Europe_east,Wind,Generation (TWh),reported,0.384
+ALB,Europe_east,Wind,Generation (TWh),reported,0.0
+EST,Europe_east,Wind,Generation (TWh),reported,1.14
+LVA,Europe_east,Wind,Generation (TWh),reported,0.219
+XKX,Europe_east,Wind,Generation (TWh),reported,0.373
+MKD,Europe_east,Wind,Generation (TWh),reported,0.278
+LUX,Europe_west,Wind,Generation (TWh),reported,0.478
+MDA,Europe_east,Wind,Generation (TWh),reported,0.238
+CYP,MiddleEast,Wind,Generation (TWh),reported,0.209
+MNE,Europe_east,Wind,Generation (TWh),reported,0.298
+MLT,Europe_west,Wind,Generation (TWh),reported,0.0
+BRA,SA_south,Wind,Generation (TWh),reported,115.837
+MEX,North_America,Wind,Generation (TWh),reported,21.84
+ARG,SA_south,Wind,Generation (TWh),reported,18.632
+COL,SA_north,Wind,Generation (TWh),reported,0.151
+CHL,SA_south,Wind,Generation (TWh),reported,11.58
+PER,SA_north,Wind,Generation (TWh),reported,2.133
+ECU,SA_north,Wind,Generation (TWh),reported,0.195
+PRY,SA_south,Wind,Generation (TWh),reported,0.0
+DOM,SA_north,Wind,Generation (TWh),reported,1.432
+PRI,SA_north,Wind,Generation (TWh),reported,0.223
+URY,SA_south,Wind,Generation (TWh),reported,4.868
+BOL,SA_south,Wind,Generation (TWh),reported,0.273
+CRI,SA_north,Wind,Generation (TWh),reported,1.55
+SLV,SA_north,Wind,Generation (TWh),reported,0.175
+SAU,MiddleEast,Wind,Generation (TWh),reported,1.588
+IRN,MiddleEast,Wind,Generation (TWh),reported,1.172
+ARE,MiddleEast,Wind,Generation (TWh),reported,0.221
+KWT,MiddleEast,Wind,Generation (TWh),reported,1.86
+ISR,MiddleEast,Wind,Generation (TWh),reported,0.46
+OMN,MiddleEast,Wind,Generation (TWh),reported,0.1
+USA,North_America,Wind,Generation (TWh),reported,464.39
+CAN,North_America,Wind,Generation (TWh),reported,52.585
+AUS,Australia,Wind,Generation (TWh),reported,39.594
+NZL,Australia,Wind,Generation (TWh),reported,4.205
+EGY,Africa_north,Wind,Capacity (GW),reported,3.03
+ZAF,Africa_south,Wind,Capacity (GW),reported,4.33
+MAR,Africa_north,Wind,Capacity (GW),reported,2.45
+NGA,Africa_south,Wind,Capacity (GW),reported,0.0
+ETH,Africa_south,Wind,Capacity (GW),reported,0.5
+TUN,Africa_north,Wind,Capacity (GW),reported,0.25
+KEN,Africa_south,Wind,Capacity (GW),reported,0.44
+CHN,EastAsia,Wind,Capacity (GW),reported,640.63
+IND,India,Wind,Capacity (GW),reported,54.51
+JPN,EastAsia,Wind,Capacity (GW),reported,6.24
+KOR,EastAsia,Wind,Capacity (GW),reported,2.45
+IDN,SEAsia,Wind,Capacity (GW),missing_value,
+VNM,SEAsia,Wind,Capacity (GW),missing_value,
+TWN,EastAsia,Wind,Capacity (GW),reported,4.52
+THA,SEAsia,Wind,Capacity (GW),reported,1.54
+MYS,SEAsia,Wind,Capacity (GW),reported,0.0
+PAK,India,Wind,Capacity (GW),reported,1.85
+PHL,SEAsia,Wind,Capacity (GW),reported,0.52
+KAZ,MiddleEast,Wind,Capacity (GW),reported,1.91
+BGD,India,Wind,Capacity (GW),reported,0.06
+UZB,MiddleEast,Wind,Capacity (GW),reported,1.65
+SGP,SEAsia,Wind,Capacity (GW),absent_record,
+AZE,MiddleEast,Wind,Capacity (GW),reported,0.06
+KHM,SEAsia,Wind,Capacity (GW),absent_record,
+TJK,MiddleEast,Wind,Capacity (GW),reported,0.0
+LKA,India,Wind,Capacity (GW),missing_value,
+KGZ,MiddleEast,Wind,Capacity (GW),missing_value,
+GEO,MiddleEast,Wind,Capacity (GW),reported,0.02
+MNG,EastAsia,Wind,Capacity (GW),reported,0.16
+ARM,MiddleEast,Wind,Capacity (GW),reported,0.0
+RUS,Europe_east,Wind,Capacity (GW),reported,2.88
+DEU,Europe_west,Wind,Capacity (GW),reported,77.81
+FRA,Europe_west,Wind,Capacity (GW),reported,25.65
+TUR,MiddleEast,Wind,Capacity (GW),reported,14.78
+ITA,Europe_west,Wind,Capacity (GW),reported,13.57
+GBR,Europe_west,Wind,Capacity (GW),reported,33.4
+ESP,Europe_west,Wind,Capacity (GW),reported,33.3
+POL,Europe_east,Wind,Capacity (GW),reported,10.6
+NOR,Europe_west,Wind,Capacity (GW),reported,5.16
+SWE,Europe_west,Wind,Capacity (GW),reported,17.38
+NLD,Europe_west,Wind,Capacity (GW),reported,11.78
+FIN,Europe_west,Wind,Capacity (GW),reported,9.38
+BEL,Europe_west,Wind,Capacity (GW),reported,5.85
+AUT,Europe_west,Wind,Capacity (GW),reported,4.29
+CZE,Europe_east,Wind,Capacity (GW),reported,0.37
+CHE,Europe_west,Wind,Capacity (GW),reported,0.11
+PRT,Europe_west,Wind,Capacity (GW),reported,5.61
+GRC,Europe_east,Wind,Capacity (GW),reported,5.71
+ROU,Europe_east,Wind,Capacity (GW),reported,3.28
+HUN,Europe_east,Wind,Capacity (GW),reported,0.32
+BLR,Europe_east,Wind,Capacity (GW),reported,0.12
+DNK,Europe_west,Wind,Capacity (GW),reported,7.55
+SRB,Europe_east,Wind,Capacity (GW),reported,0.8
+IRL,Europe_west,Wind,Capacity (GW),reported,5.13
+BGR,Europe_east,Wind,Capacity (GW),reported,0.71
+SVK,Europe_east,Wind,Capacity (GW),reported,0.0
+HRV,Europe_east,Wind,Capacity (GW),reported,1.38
+ISL,Europe_west,Wind,Capacity (GW),missing_value,
+SVN,Europe_east,Wind,Capacity (GW),reported,0.0
+LTU,Europe_east,Wind,Capacity (GW),reported,2.51
+BIH,Europe_east,Wind,Capacity (GW),reported,0.24
+ALB,Europe_east,Wind,Capacity (GW),missing_value,
+EST,Europe_east,Wind,Capacity (GW),reported,0.71
+LVA,Europe_east,Wind,Capacity (GW),reported,0.13
+XKX,Europe_east,Wind,Capacity (GW),missing_value,
+MKD,Europe_east,Wind,Capacity (GW),reported,0.1
+LUX,Europe_west,Wind,Capacity (GW),reported,0.23
+MDA,Europe_east,Wind,Capacity (GW),reported,0.25
+CYP,MiddleEast,Wind,Capacity (GW),reported,0.17
+MNE,Europe_east,Wind,Capacity (GW),reported,0.12
+MLT,Europe_west,Wind,Capacity (GW),reported,0.0
+BRA,SA_south,Wind,Capacity (GW),reported,34.87
+MEX,North_America,Wind,Capacity (GW),reported,7.51
+ARG,SA_south,Wind,Capacity (GW),reported,4.5
+COL,SA_north,Wind,Capacity (GW),reported,0.03
+CHL,SA_south,Wind,Capacity (GW),reported,5.88
+PER,SA_north,Wind,Capacity (GW),reported,1.34
+ECU,SA_north,Wind,Capacity (GW),reported,0.07
+PRY,SA_south,Wind,Capacity (GW),reported,0.0
+DOM,SA_north,Wind,Capacity (GW),reported,0.48
+PRI,SA_north,Wind,Capacity (GW),reported,0.13
+URY,SA_south,Wind,Capacity (GW),reported,1.52
+BOL,SA_south,Wind,Capacity (GW),reported,0.14
+CRI,SA_north,Wind,Capacity (GW),reported,0.44
+SLV,SA_north,Wind,Capacity (GW),missing_value,
+SAU,MiddleEast,Wind,Capacity (GW),missing_value,
+IRN,MiddleEast,Wind,Capacity (GW),reported,0.38
+ARE,MiddleEast,Wind,Capacity (GW),missing_value,
+KWT,MiddleEast,Wind,Capacity (GW),reported,0.01
+ISR,MiddleEast,Wind,Capacity (GW),reported,0.35
+OMN,MiddleEast,Wind,Capacity (GW),reported,0.05
+USA,North_America,Wind,Capacity (GW),reported,158.83
+CAN,North_America,Wind,Capacity (GW),reported,17.74
+AUS,Australia,Wind,Capacity (GW),reported,16.35
+NZL,Australia,Wind,Capacity (GW),reported,1.26

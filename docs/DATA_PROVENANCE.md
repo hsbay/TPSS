@@ -1,0 +1,7 @@
+# Data provenance and distribution
+
+The six annual/hourly weather inputs in `config/era5_resource/` were byte-identical to the corresponding verified TPSS_Internal inputs during migration. The associated ERA5 local code baseline is commit `3a71d6cf83400322968ca8890171b584aa0b7ea4`. This associates the processing implementation with the handoff; it does not prove that every weather file was regenerated from that commit. ERA5 inputs originate from NSF/NCAR archives, with Natural Earth 5.1.1 and GEBCO 2026 geography. See the ERA5 repository documentation for processing provenance.
+
+`IN/WEO2026_AnnexA_Free_Dataset_Regions.csv` supplies WEO historical and CPS geography. `config/TES-export.csv` is the multi-year annual model export. Hydro and VRE inventory and transmission tables are retained as supplied. Historical demand acquisition, proxies, boundary imputation and corrections are described in `docs/download_notes.md` and `provenance/demand/`; historical hotfix scripts are evidence, not instructions to reapply corrections to canonical inputs.
+
+The migration manifest records reviewed input and source bytes. It excludes generated results and AppleDouble metadata. Redistribution rights for WEO and other source-derived data have not been established; keep this baseline local pending review. Local environment records and logs can contain machine-specific paths and should be reviewed before publication.

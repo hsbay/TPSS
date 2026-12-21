@@ -1,0 +1,8 @@
+pypsa
+jupyterlab
+pandas
+numpy
+pyarrow
+matplotlib
+pyyaml
+xarray
