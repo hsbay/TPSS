@@ -1,0 +1,2 @@
+solar_envelope,onshore_wind_envelope,offshore_wind_envelope,scenario_role,feasible_capacity_ceilings_and_share_bounds,calibration_score,max_solar_pu,max_wind_pu,max_relative_share_variance
+50,20,50,candidate,True,0.2079844366,0.6076199584,0.6950045487,0.1000000000

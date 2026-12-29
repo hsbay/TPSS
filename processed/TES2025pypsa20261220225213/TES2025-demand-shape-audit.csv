@@ -1,0 +1,8 @@
+region,shape_source,source_annual_twh,target_candidate_demand_twh,load_case,requested_load_case
+North America,config/demand/weo-regional-demand-2025-monthly-corrected-hourly.csv,9289.7832752560,5881.6237180750,control-2025,managed
+Central and South America,config/demand/weo-regional-demand-2025-monthly-corrected-hourly.csv,2774.4090545473,1415.5248050326,control-2025,managed
+Europe,config/demand/weo-regional-demand-2025-monthly-corrected-hourly.csv,7380.1921687670,4032.6967766558,control-2025,managed
+Africa,config/demand/weo-regional-demand-2025-monthly-corrected-hourly.csv,2791.8818841058,929.0671352842,control-2025,managed
+Middle East,config/demand/weo-regional-demand-2025-monthly-corrected-hourly.csv,3281.6935834514,1456.3341370627,control-2025,managed
+Eurasia,config/demand/weo-regional-demand-2025-monthly-corrected-hourly.csv,2096.8639977085,1451.0161107437,control-2025,managed
+Asia Pacific,config/demand/weo-regional-demand-2025-monthly-corrected-hourly.csv,36556.3080361611,17235.7573171461,control-2025,managed

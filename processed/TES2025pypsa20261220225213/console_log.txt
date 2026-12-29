@@ -1,0 +1,184 @@
+COMMAND:
+python3 -B -u bin/run_pypsa_TES_canonical.py --year 2025 --load-case managed --bess-allocation vre-share --global-copperplate-diagnostic --resource-tilt 0.0 --solar-resource-tilt 0.0 --onshore-wind-resource-tilt 0.0 --offshore-wind-resource-tilt 1 --solar-envelope 50 --onshore-wind-envelope 20 --offshore-wind-envelope 50 --hydro-cagr-width-pp 1.0 --nuclear-cagr-width-pp 1.0 --other-clean-cagr-width-pp 1.0 --psh-power-from-tes --psh-duration-from-tes --offshore-wind-share-from-tes --output-dir processed/TES2025pypsa20261220225213 
+
+
+TES 2025 GEOGRAPHIC + TRANSFER + 2025-WEATHER stress-test preflight
+================================================================================
+Hourly demand chronology:           control-2025 (requested managed)
+TES export:                         config/TES-export.csv
+TES row role:                       control (control year 2025)
+TES available years:                2025,2026,2027,2028,2029,2030,2031,2032,2033,2034,2035,2036,2037,2038,2039,2040,2041,2042,2043,2044,2045,2046,2047,2048,2049,2050
+TES pre-storage demand:             32,402.020000 TWh
+Regional demand sum:                32,402.020000 TWh
+TES final generation requirement:   32,402.010000 TWh
+TES storage-loss allowance:         0.000000 TWh
+Storage-loss accounting mode:       excluded-from-final-generation
+Accounting reconciliation:          0.010000 TWh
+Raw accounting reconciliation:      0.009999969800 TWh
+Normalized accounting reconciliation: 0.010000000000 TWh
+Reconciliation normalization delta: +30.200463 kWh
+Regional gross generation targets:  32,402.020000 TWh
+Selected ERA5 solar envelope:       top50
+Selected ERA5 onshore envelope:     top20
+Selected ERA5 offshore envelope:    top50
+Regional VRE resource-geography weighting (legacy/default): 0.000
+Solar resource-geography weighting:                 0.000
+Onshore wind resource-geography weighting:          0.000
+Offshore wind resource-geography weighting:         1.000
+Total clean-generation geography weighting:         0.000
+Offshore wind treatment:            observed 2025 regional onshore/offshore mix (candidate share ignored)
+Max gen-share variance vs demand:   +/-10.0% relative
+Max calibrated solar p.u.:          0.702494
+Max calibrated wind p.u.:           0.931500
+TES BESS canonical:                 5,449.474544 GW / 65.39369453 TWh / 85.0% RTE
+TES BESS export energy:             0.83115200 TWh
+TES BESS export multiplier:         0.012709971595483x
+TES BESS diagnostic run:            69.262667 GW / 0.83115200 TWh
+BESS geographic allocation:         vre-share
+BESS regional shares:
+  North America                share=17.477%  power=    12.105 GW  energy=   0.145 TWh
+  Central and South America    share=5.202%  power=     3.603 GW  energy=   0.043 TWh
+  Europe                       share=19.989%  power=    13.845 GW  energy=   0.166 TWh
+  Africa                       share=1.182%  power=     0.819 GW  energy=   0.010 TWh
+  Middle East                  share=0.783%  power=     0.542 GW  energy=   0.007 TWh
+  Eurasia                      share=0.515%  power=     0.357 GW  energy=   0.004 TWh
+  Asia Pacific                 share=54.853%  power=    37.992 GW  energy=   0.456 TWh
+Hydro hard-floor share:                11.268%
+Hydro hard-floor capacity:             122.329 GW
+Hydro dispatchable above floor:        963.302 GW
+PSH empirical baseline (IHA end-2025): 201.000 GW
+Ordinary-hydro growth vs control row:  0.0% (4,491.870 / 4,491.870 TWh)
+PSH power source:                      TES-export.csv psh_power_gw = 201.000000 GW
+PSH duration source:                   TES-export.csv psh_duration_hours = 8.000000 h
+Pumped storage diagnostic:          201.000 GW / 1.608000 TWh / 80.0% RTE (8.0 h)
+Transfer formulation:                global-copperplate-control
+Transmission abstraction:            COMPLETE 7-BUS LOSSLESS MESH (NONPHYSICAL ADEQUACY UPPER BOUND)
+Copper-plate cap per direction:      4,478.437 GW (= peak global hourly demand)
+Copper-plate efficiency:             100.0%
+
+Derived 2025 annual demand geography (WEO Historical 2025 control):
+  North America                  5881.624 TWh  share=18.152%  source=Historical 2025
+  Central and South America      1415.525 TWh  share=4.369%  source=Historical 2025
+  Europe                         4032.697 TWh  share=12.446%  source=Historical 2025
+  Africa                          929.067 TWh  share=2.867%  source=Historical 2025
+  Middle East                    1456.334 TWh  share=4.495%  source=Historical 2025
+  Eurasia                        1451.016 TWh  share=4.478%  source=Historical 2025
+  Asia Pacific                  17235.757 TWh  share=53.193%  source=Historical 2025
+
+Annual generation geography before chronology:
+  North America                demand=  5881.624  gross_gen=  5748.848  net=  -132.775 TWh
+  Central and South America    demand=  1415.525  gross_gen=  1493.590  net=   +78.065 TWh
+  Europe                       demand=  4032.697  gross_gen=  4057.969  net=   +25.272 TWh
+  Africa                       demand=   929.067  gross_gen=  1014.000  net=   +84.933 TWh
+  Middle East                  demand=  1456.334  gross_gen=  1540.759  net=   +84.425 TWh
+  Eurasia                      demand=  1451.016  gross_gen=  1557.519  net=  +106.503 TWh
+  Asia Pacific                 demand= 17235.757  gross_gen= 16989.335  net=  -246.422 TWh
+
+Global copper-plate diagnostic links (complete mesh; nonphysical):
+  North America                <-> Central and South America      4478.437 GW each direction, 100% efficient
+  North America                <-> Europe                         4478.437 GW each direction, 100% efficient
+  North America                <-> Africa                         4478.437 GW each direction, 100% efficient
+  North America                <-> Middle East                    4478.437 GW each direction, 100% efficient
+  North America                <-> Eurasia                        4478.437 GW each direction, 100% efficient
+  North America                <-> Asia Pacific                   4478.437 GW each direction, 100% efficient
+  Central and South America    <-> Europe                         4478.437 GW each direction, 100% efficient
+  Central and South America    <-> Africa                         4478.437 GW each direction, 100% efficient
+  Central and South America    <-> Middle East                    4478.437 GW each direction, 100% efficient
+  Central and South America    <-> Eurasia                        4478.437 GW each direction, 100% efficient
+  Central and South America    <-> Asia Pacific                   4478.437 GW each direction, 100% efficient
+  Europe                       <-> Africa                         4478.437 GW each direction, 100% efficient
+  Europe                       <-> Middle East                    4478.437 GW each direction, 100% efficient
+  Europe                       <-> Eurasia                        4478.437 GW each direction, 100% efficient
+  Europe                       <-> Asia Pacific                   4478.437 GW each direction, 100% efficient
+  Africa                       <-> Middle East                    4478.437 GW each direction, 100% efficient
+  Africa                       <-> Eurasia                        4478.437 GW each direction, 100% efficient
+  Africa                       <-> Asia Pacific                   4478.437 GW each direction, 100% efficient
+  Middle East                  <-> Eurasia                        4478.437 GW each direction, 100% efficient
+  Middle East                  <-> Asia Pacific                   4478.437 GW each direction, 100% efficient
+  Eurasia                      <-> Asia Pacific                   4478.437 GW each direction, 100% efficient
+
+Annual controls: processed/TES2025pypsa20261220225213/TES2025-geographic-annual-controls.csv
+VRE audit:       processed/TES2025pypsa20261220225213/TES2025-vre-audit.csv
+Geo audit:       processed/TES2025pypsa20261220225213/TES2025-geographic-audit.csv
+
+Solving seven-region TES 2025 stress test with global copper-plate sharing, control-2025 demand chronology, and 2025 weather
+/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/pypsa/network/io.py:2079: FutureWarning: pandas infers the `str` dtype for string data since its version 3.0. PyPSA still converts it back to numpy object dtype on import, but will keep it from PyPSA 2.0 on. Set `pypsa.options.api.legacy_string_dtype` explicitly to suppress this warning.
+  new_static = _coerce_string_dtypes(new_static)
+Maximum active generation dispatch cost: 190.00000
+Effective transfer marginal cost:       190.00001
+Effective BESS discharge cost:          190.02000
+Effective PSH discharge cost:           190.01500
+INFO:linopy.model: Solve problem using Highs solver
+INFO:linopy.io:Writing objective.
+Writing constraints.:   0%|[38;2;128;191;255m          [0m| 0/42 [00:00<?, ?it/s]Writing constraints.:   2%|[38;2;128;191;255m▏         [0m| 1/42 [00:00<00:05,  7.17it/s]Writing constraints.:   5%|[38;2;128;191;255m▍         [0m| 2/42 [00:00<00:05,  8.00it/s]Writing constraints.:  10%|[38;2;128;191;255m▉         [0m| 4/42 [00:00<00:03, 11.06it/s]Writing constraints.:  14%|[38;2;128;191;255m█▍        [0m| 6/42 [00:00<00:02, 13.30it/s]Writing constraints.:  26%|[38;2;128;191;255m██▌       [0m| 11/42 [00:00<00:01, 23.45it/s]Writing constraints.:  33%|[38;2;128;191;255m███▎      [0m| 14/42 [00:00<00:01, 15.10it/s]Writing constraints.:  81%|[38;2;128;191;255m████████  [0m| 34/42 [00:01<00:00, 52.23it/s]Writing constraints.: 100%|[38;2;128;191;255m██████████[0m| 42/42 [00:01<00:00, 38.36it/s]
+Writing continuous variables.:   0%|[38;2;128;191;255m          [0m| 0/5 [00:00<?, ?it/s]Writing continuous variables.:  60%|[38;2;128;191;255m██████    [0m| 3/5 [00:00<00:00, 28.49it/s]Writing continuous variables.: 100%|[38;2;128;191;255m██████████[0m| 5/5 [00:00<00:00, 39.20it/s]
+INFO:linopy.io: Writing time: 1.43s
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+LP linopy-problem-r3gp9uv0 has 3372586 rows; 1410360 cols; 5947956 nonzeros
+Coefficient ranges:
+  Matrix  [9e-01, 1e+00]
+  Cost    [1e-04, 1e+06]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e-13, 9e+06]
+WARNING: Problem has some excessively small bounds on constraints
+WARNING: Problem has some excessively large bounds on constraints
+WARNING:    Consider scaling the    bounds by 1e-1, or setting the user_bound_scale option to -4
+WARNING: Problem is badly scaled, which may compromise the speed, accuracy and reliability of solvers in HiGHS
+Presolving model
+3372586 rows, 1410360 cols, 5947956 nonzeros 0s
+Initial sweep identifies 0 + 2820720 + 0 = 2820720 / 3372586 empty + singleton + redundant rows
+183988 rows, 1103760 cols, 2084880 nonzeros 5s
+Considering dependency of 122668 equations in 613200 variables with 735868 nonzeros
+Dependent equations search removed 0 equations and 0 nonzeros
+183988 rows, 1103760 cols, 2084880 nonzeros 5s
+Presolve reductions: rows 183988(-3188598); columns 1103760(-306600); nonzeros 2084880(-3863076) 
+Solving the presolved LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     1.2918205592e+08 Pr: 61327(4.42747e+07) 10.6s
+      27221     1.3871756187e+09 Pr: 42807(4.28059e+06); Du: 0(1.69245e-06) 15.7s
+      47082     1.3922864842e+09 Pr: 29429(1.75265e+06); Du: 0(1.00242e-06) 20.9s
+      62089     1.3922865951e+09 Pr: 14394(752761); Du: 0(5.512e-07) 26.0s
+      74122     1.3922866553e+09 Pr: 2036(169985); Du: 0(6.26963e-07) 31.1s
+      76347     1.3922601916e+09 Pr: 0(0); Du: 0(2.73341e-09) 33.4s
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Model name          : linopy-problem-r3gp9uv0
+Model status        : Optimal
+Simplex   iterations: 76347
+Objective value     :  1.3922601916e+09
+P-D objective error :  4.1955197895e-15
+HiGHS run time      :         36.46
+INFO:linopy.constants: Optimization successful: 
+Status: ok
+Termination condition: optimal
+Solution: 1410360 primals, 4353748 duals
+Objective: 1.39e+09
+Solver: highs
+Runtime: 36.46s
+MIP gap: inf
+Dual bound: 0.00e+00
+Solver model: available
+Solver message: Optimal
+
+INFO:pypsa.optimization.optimize:The shadow-prices of the constraints Generator-fix-p-lower, Generator-fix-p-upper, Generator-p-ramp_limit_up, Generator-p-ramp_limit_down, Link-fix-p-lower, Link-fix-p-upper, StorageUnit-fix-p_dispatch-lower, StorageUnit-fix-p_dispatch-upper, StorageUnit-fix-p_store-lower, StorageUnit-fix-p_store-upper, StorageUnit-fix-state_of_charge-lower, StorageUnit-fix-state_of_charge-upper, StorageUnit-energy_balance, annual_energy::hydro::North America, annual_energy::coal::North America, annual_energy::gas::North America, annual_energy::oil_other_fossil::North America, annual_energy::hydro::Central and South America, annual_energy::coal::Central and South America, annual_energy::gas::Central and South America, annual_energy::oil_other_fossil::Central and South America, annual_energy::hydro::Europe, annual_energy::coal::Europe, annual_energy::gas::Europe, annual_energy::oil_other_fossil::Europe, annual_energy::hydro::Africa, annual_energy::coal::Africa, annual_energy::gas::Africa, annual_energy::oil_other_fossil::Africa, annual_energy::hydro::Middle East, annual_energy::coal::Middle East, annual_energy::gas::Middle East, annual_energy::oil_other_fossil::Middle East, annual_energy::hydro::Eurasia, annual_energy::coal::Eurasia, annual_energy::gas::Eurasia, annual_energy::oil_other_fossil::Eurasia, annual_energy::hydro::Asia Pacific, annual_energy::coal::Asia Pacific, annual_energy::gas::Asia Pacific, annual_energy::oil_other_fossil::Asia Pacific were not assigned to the network.
+INFO:pypsa.network.io:Exported network 'Unnamed Network' saved to 'processed/TES2025pypsa20261220225213/TES2025-solved-network.nc contains: buses, generators, sub_networks, storage_units, loads, carriers, links
+Solved-network checkpoint:          processed/TES2025pypsa20261220225213/TES2025-solved-network.nc
+  Unserved energy: 0.000000 TWh
+  Shortage hours:  0 region-hours
+  Peak unserved:   -0.000 GW
+  Spill:           0.000000 TWh
+  VRE curtailment: 0.000000 TWh
+  Transfer sent:   379.197936 TWh
+  Max corridor utilization: 20.9%
+
+Outputs
+================================================================================
+Summary:  processed/TES2025pypsa20261220225213/TES2025-regional-summary.csv
+Hourly:   processed/TES2025pypsa20261220225213/TES2025-hourly.csv
+Transfers:processed/TES2025pypsa20261220225213/TES2025-transfer-summary.csv
+
+RUN EXIT STATUS: 0
+RUN DIRECTORY: processed/TES2025pypsa20261220225213

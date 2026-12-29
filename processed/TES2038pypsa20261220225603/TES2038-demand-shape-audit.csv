@@ -1,0 +1,8 @@
+region,shape_source,load_case,source_annual_twh,target_candidate_demand_twh,annual_rescale_factor,peak_gw,load_factor,chronology_interpolation_alpha,requested_load_case
+North America,config/demand/TES2038-load-managed-hourly.csv,managed,9003.7137916749,9021.3781548070,1.0019618975,1416.4245220331,0.7270685256,1.0000000000,managed
+Central and South America,config/demand/TES2038-load-managed-hourly.csv,managed,2753.8302476034,2760.1610885403,1.0022989220,406.0331442807,0.7760127140,1.0000000000,managed
+Europe,config/demand/TES2038-load-managed-hourly.csv,managed,7245.8507430777,7262.5083887500,1.0022989220,1106.2551508724,0.7494233752,1.0000000000,managed
+Africa,config/demand/TES2038-load-managed-hourly.csv,managed,2705.9087042031,2569.3640919157,0.9495383521,374.6516629230,0.7828776226,1.0000000000,managed
+Middle East,config/demand/TES2038-load-managed-hourly.csv,managed,3186.7283580081,3194.0543979341,1.0022989220,504.7344107499,0.7223959258,1.0000000000,managed
+Eurasia,config/demand/TES2038-load-managed-hourly.csv,managed,2091.8784978401,2096.6875633373,1.0022989220,295.7492207329,0.8092934100,1.0000000000,managed
+Asia Pacific,config/demand/TES2038-load-managed-hourly.csv,managed,36433.0137538133,36516.7704106097,1.0022989220,5282.8756523781,0.7890742413,1.0000000000,managed
